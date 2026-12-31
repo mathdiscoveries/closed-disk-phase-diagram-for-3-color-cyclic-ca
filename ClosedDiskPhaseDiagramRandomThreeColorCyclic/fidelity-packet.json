@@ -1,0 +1,825 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple",
+      "type": "Type",
+      "value": "{ p : Fin 3 → ℝ // (∀ (a : Fin 3), 0 ≤ p a) ∧ ∑ a : Fin 3, p a = 1 }"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts",
+      "type": "Type",
+      "value": "ℕ × ℕ × ℕ"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk",
+      "type": "Set ℂ",
+      "value": "Metric.closedBall 0 1"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law",
+      "type": "Type",
+      "value": "MeasureTheory.ProbabilityMeasure ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint",
+      "value_typed": "MeasureTheory.ProbabilityMeasure (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type)"
+    },
+    {
+      "equations": [
+        {
+          "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.LimitSpace.eq_1",
+          "statement": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.LimitSpace = { ν : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law // ∃ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds ν) }"
+        }
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.LimitSpace",
+      "type": "Type",
+      "value": "{ ν : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law //\n  ∃ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple),\n    Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop\n      (nhds ν) }"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark",
+      "type": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts → Type",
+      "value": "fun (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts) => Fin k.1 ⊕ Fin k.2.1 ⊕ Fin k.2.2"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint",
+      "type": "Set ℝ",
+      "value": "Set.Icc 0 1"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.arc",
+      "type": "(k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts) →\n  (ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℝ) →\n    ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℝ",
+      "value": "fun (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts)\n    (x : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℝ)\n    (i j : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k) =>\n  have d := if k.1 < k.2.1 then x i - x j else x j - x i;\n  if 0 < d then d else 1 + d"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.balance",
+      "type": "(k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts) →\n  (ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℝ) →\n    ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℤ",
+      "value": "fun (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts)\n    (x : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℝ)\n    (i j : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k) =>\n  ∑ a : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k,\n    if\n        ClosedDiskPhaseDiagramRandomThreeColorCyclic.arc k x i a <\n          ClosedDiskPhaseDiagramRandomThreeColorCyclic.arc k x i j then\n      ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign k a\n    else 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne",
+      "type": "ℝ → ℝ",
+      "value": "fun (w : ℝ) => ∑' (k : ℕ), (w / 2) ^ (2 * k + 1) / (↑k.factorial * ↑(k + 1).factorial)",
+      "value_typed": "fun (w : ℝ) => ∑' (k : ℕ), (w / 2) ^ (2 * k + 1) / ((↑k.factorial : ℝ) * (↑(k + 1).factorial : ℝ))"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio",
+      "type": "ℝ → ℝ → ℝ",
+      "value": "fun (a x : ℝ) =>\n  if x = 1 then a else ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne (2 * a * √(1 - x)) / √(1 - x)"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.conditionalLaw",
+      "type": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts → ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law",
+      "value": "fun (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts) =>\n  MeasureTheory.ProbabilityMeasure.map\n    ⟨MeasureTheory.Measure.pi fun (x : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k) =>\n        MeasureTheory.volume.restrict (Set.Ico 0 1),\n      ⋯⟩\n    (ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax k)"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant",
+      "type": "ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple → ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk",
+      "type_typed": "ℕ →\n  ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple →\n    (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)",
+      "value": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) =>\n  ⟨ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase n p /\n      ↑(1 + ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n p),\n    ⋯⟩",
+      "value_typed": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) =>\n  ⟨ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase n p /\n      (↑(1 + ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n p) : ℂ),\n    ⋯⟩"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskLaw",
+      "type": "↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk → ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law",
+      "type_typed": "(↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type) → ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law",
+      "value": "fun (z : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk) =>\n  if z = 0 then ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty\n  else\n    ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z)\n      (ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z)",
+      "value_typed": "fun (z : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)) =>\n  if z = 0 then ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty\n  else\n    ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z)\n      (ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z)"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.edge",
+      "type": "{n : ℕ} → [NeZero n] → (Fin n → Fin 3) → Fin n → ℤ",
+      "value": "fun {n : ℕ} [NeZero n] (x : Fin n → Fin 3) (i : Fin n) =>\n  if x (i + 1) = x i then 0 else if x (i + 1) = x i + 1 then 1 else -1"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn",
+      "type": "(ℤ → ℤ) → ℤ → ℕ",
+      "value": "fun (h : ℤ → ℤ) (i : ℤ) => sInf {r : ℕ | 0 < r ∧ h (i + ↑r) = h i}",
+      "value_typed": "fun (h : ℤ → ℤ) (i : ℤ) => sInf {r : ℕ | 0 < r ∧ h (i + (↑r : ℤ)) = h i}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.height",
+      "type": "{n : ℕ} → [NeZero n] → (Fin n → Fin 3) → ℤ → ℤ",
+      "value": "fun {n : ℕ} [NeZero n] (x : Fin n → Fin 3) (i : ℤ) =>\n  have d := fun (j : ℤ) =>\n    ClosedDiskPhaseDiagramRandomThreeColorCyclic.edge (ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented x)\n      (Fin.ofNat n (j % ↑n).toNat);\n  ↑↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented x 0) + ∑ j ∈ Finset.Ico 0 i, d j - ∑ j ∈ Finset.Ico i 0, d j",
+      "value_typed": "fun {n : ℕ} [NeZero n] (x : Fin n → Fin 3) (i : ℤ) =>\n  have d := fun (j : ℤ) =>\n    ClosedDiskPhaseDiagramRandomThreeColorCyclic.edge (ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented x)\n      (Fin.ofNat n (j % (↑n : ℤ)).toNat);\n  (↑(↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented x 0) : ℕ) : ℤ) + ∑ j ∈ Finset.Ico 0 i, d j -\n    ∑ j ∈ Finset.Ico i 0, d j"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.iidColors",
+      "type": "(n : ℕ) →\n  ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple → MeasureTheory.ProbabilityMeasure (Fin n → Fin 3)",
+      "value": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) =>\n  ⟨MeasureTheory.Measure.pi fun (x : Fin n) => (PMF.ofFintype (fun (i : Fin 3) => ENNReal.ofReal (↑p i)) ⋯).toMeasure,\n    ⋯⟩",
+      "value_typed": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) =>\n  ⟨MeasureTheory.Measure.pi fun (x : Fin n) =>\n      (PMF.ofFintype (fun (i : Fin 3) => ENNReal.ofReal ((↑p : Fin 3 → ℝ) i)) ⋯).toMeasure,\n    ⋯⟩"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity",
+      "type": "ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple → ℝ",
+      "value": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) => ↑n * ↑p 0 * ↑p 1 * ↑p 2",
+      "value_typed": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) =>\n  (↑n : ℝ) * (↑p : Fin 3 → ℝ) 0 * (↑p : Fin 3 → ℝ) 1 * (↑p : Fin 3 → ℝ) 2"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf",
+      "type": "↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk → NNReal",
+      "type_typed": "(↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type) → NNReal",
+      "value": "fun (z : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk) => ((1 - ‖↑z‖) / ‖↑z‖).toNNReal",
+      "value_typed": "fun (z : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)) => ((1 - ‖(↑z : ℂ)‖) / ‖(↑z : ℂ)‖).toNNReal"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece",
+      "type": "(ℕ → ℝ) → ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint",
+      "type_typed": "(ℕ → ℝ) → (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type)",
+      "value": "fun (v : ℕ → ℝ) =>\n  ⨆ (j : ℕ),\n    Set.projIcc 0 1 ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order (v j * ∏ i ∈ Finset.range j, (1 - v i))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty",
+      "type": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law",
+      "value": "MeasureTheory.ProbabilityMeasure.map\n  ⟨MeasureTheory.Measure.infinitePi fun (j : ℕ) => ProbabilityTheory.betaMeasure (1 / 2) ((↑j + 1) / 2),\n    ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_product_prob⟩\n  ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece",
+      "value_typed": "MeasureTheory.ProbabilityMeasure.map\n  ⟨MeasureTheory.Measure.infinitePi fun (j : ℕ) => ProbabilityTheory.betaMeasure (1 / 2) (((↑j : ℝ) + 1) / 2),\n    ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_product_prob⟩\n  ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece"
+    },
+    {
+      "equations": [
+        {
+          "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient.eq_1",
+          "statement": "∀ (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n p = if h : n = 0 then ⟨MeasureTheory.Measure.dirac 0, ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_dirac_prob⟩ else (ClosedDiskPhaseDiagramRandomThreeColorCyclic.iidColors n p).map ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled"
+        }
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient",
+      "type": "ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple → ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law",
+      "value": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) =>\n  if h : n = 0 then ⟨MeasureTheory.Measure.dirac 0, ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_dirac_prob⟩\n  else\n    (ClosedDiskPhaseDiagramRandomThreeColorCyclic.iidColors n p).map ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike",
+      "type": "NNReal → NNReal → ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law",
+      "value": "fun (a b : NNReal) =>\n  ⟨((ProbabilityTheory.poissonMeasure a).prod\n          ((ProbabilityTheory.poissonMeasure a).prod (ProbabilityTheory.poissonMeasure b))).bind\n      fun (k : ℕ × ℕ × ℕ) => ↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.conditionalLaw k),\n    ⋯⟩",
+      "value_typed": "fun (a b : NNReal) =>\n  ⟨((ProbabilityTheory.poissonMeasure a).prod\n          ((ProbabilityTheory.poissonMeasure a).prod (ProbabilityTheory.poissonMeasure b))).bind\n      fun (k : ℕ × ℕ × ℕ) =>\n      (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.conditionalLaw k) :\n        MeasureTheory.Measure (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type)),\n    ⋯⟩"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.longestReturn",
+      "type": "(ℤ → ℤ) → ℕ",
+      "value": "fun (h : ℤ → ℤ) =>\n  sSup {r : ℕ | ∃ (i : ℤ), h (i + 1) = h i - 1 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn h i = r}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.minCount",
+      "type": "ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple → ℝ",
+      "value": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) => ↑n * min (↑p 0) (min (↑p 1) (↑p 2))",
+      "value_typed": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) =>\n  (↑n : ℝ) * min ((↑p : Fin 3 → ℝ) 0) (min ((↑p : Fin 3 → ℝ) 1) ((↑p : Fin 3 → ℝ) 2))"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf",
+      "type": "↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk → NNReal",
+      "type_typed": "(↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type) → NNReal",
+      "value": "fun (z : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk) =>\n  have θ := Int.fract ((↑z).arg / (2 * Real.pi));\n  (θ / (1 - θ)).toNNReal",
+      "value_typed": "fun (z : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)) =>\n  have θ := Int.fract ((↑z : ℂ).arg / (2 * Real.pi));\n  (θ / (1 - θ)).toNNReal"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented",
+      "type": "{n : ℕ} → [NeZero n] → (Fin n → Fin 3) → Fin n → Fin 3",
+      "value": "fun {n : ℕ} [NeZero n] (x : Fin n → Fin 3) =>\n  if ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding x < 0 then fun (i : Fin n) => x (-i) else x"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase",
+      "type": "ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple → ℂ",
+      "value": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) =>\n  Complex.exp\n    (↑(2 * Real.pi *\n          ∑ a : Fin 3,\n            ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike n p a /\n              (1 + ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike n p a)) *\n      Complex.I)",
+      "value_typed": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) =>\n  Complex.exp\n    ((↑(2 * Real.pi *\n            ∑ a : Fin 3,\n              ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike n p a /\n                (1 + ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike n p a)) :\n        ℂ) *\n      Complex.I)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights.eq_1",
+          "statement": "∀ (z : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)) (n : ℕ),\n  ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights z n =\n    if z = 0 then fun (x : Fin 3) => 1 / 3\n    else\n      if (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z) : ℝ) = 0 then if max 3 ⌈2 * (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z) : ℝ)⌉₊ ≤ n then ![1 - (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z) : ℝ) / (↑n : ℝ), (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z) : ℝ) / (↑n : ℝ), 0] else ![1, 0, 0]\n      else\n        if (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z) : ℝ) = 0 then\n          have v := √((↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z) : ℝ) / (↑n : ℝ));\n          if max 3 ⌈9 * (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z) : ℝ)⌉₊ ≤ n then ![1 - 2 * v, v, v] else fun (x : Fin 3) => 1 / 3\n        else\n          have q := (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z) : ℝ) / ((↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z) : ℝ) + (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z) : ℝ));\n          have c := ((↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z) : ℝ) + (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z) : ℝ)) ^ 2 / (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z) : ℝ);\n          if max 3 ⌈2 * c / q⌉₊ ≤ n then ![(↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z) : ℝ) / ((↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z) : ℝ) + (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z) : ℝ)), q - c / (↑n : ℝ), c / (↑n : ℝ)] else fun (x : Fin 3) => 1 / 3"
+        }
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights",
+      "type": "↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk → ℕ → Fin 3 → ℝ",
+      "type_typed": "(↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type) → ℕ → Fin 3 → ℝ",
+      "value": "fun (z : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk) (n : ℕ) =>\n  have a := ↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z);\n  have b := ↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z);\n  have u := fun (x : Fin 3) => 1 / 3;\n  if z = 0 then u\n  else\n    if a = 0 then if max 3 ⌈2 * b⌉₊ ≤ n then ![1 - b / ↑n, b / ↑n, 0] else ![1, 0, 0]\n    else\n      if b = 0 then\n        have v := √(a / ↑n);\n        if max 3 ⌈9 * a⌉₊ ≤ n then ![1 - 2 * v, v, v] else u\n      else\n        have q := b / (a + b);\n        have c := (a + b) ^ 2 / b;\n        if max 3 ⌈2 * c / q⌉₊ ≤ n then ![a / (a + b), q - c / ↑n, c / ↑n] else u",
+      "value_typed": "fun (z : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)) (n : ℕ) =>\n  have a := (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z) : ℝ);\n  have b := (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z) : ℝ);\n  have u := fun (x : Fin 3) => 1 / 3;\n  if z = 0 then u\n  else\n    if a = 0 then if max 3 ⌈2 * b⌉₊ ≤ n then ![1 - b / (↑n : ℝ), b / (↑n : ℝ), 0] else ![1, 0, 0]\n    else\n      if b = 0 then\n        have v := √(a / (↑n : ℝ));\n        if max 3 ⌈9 * a⌉₊ ≤ n then ![1 - 2 * v, v, v] else u\n      else\n        have q := b / (a + b);\n        have c := (a + b) ^ 2 / b;\n        if max 3 ⌈2 * c / q⌉₊ ≤ n then ![a / (a + b), q - c / (↑n : ℝ), c / (↑n : ℝ)] else u"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.recordGaps",
+      "type": "(ℤ → ℤ) → Set ℕ",
+      "value": "fun (h : ℤ → ℤ) =>\n  {r : ℕ |\n    0 < r ∧\n      ∃ i ∈ ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h,\n        i + ↑r ∈ ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h ∧\n          ∀ j ∈ Set.Ioo i (i + ↑r), j ∉ ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h}",
+      "value_typed": "fun (h : ℤ → ℤ) =>\n  {r : ℕ |\n    0 < r ∧\n      ∃ i ∈ ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h,\n        i + (↑r : ℤ) ∈ ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h ∧\n          ∀ j ∈ Set.Ioo i (i + (↑r : ℤ)), j ∉ ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h}"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.records",
+      "type": "(ℤ → ℤ) → Set ℤ",
+      "value": "fun (h : ℤ → ℤ) => {i : ℤ | ∀ j ≤ i, h j ≤ h i}"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "equations": [
+        {
+          "cast_targets": [
+            "Nat.cast : ℕ → ℝ"
+          ],
+          "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled.eq_1",
+          "statement": "∀ {n : ℕ} [inst : NeZero n] (x : Fin n → Fin 3), ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled x = Set.projIcc 0 1 ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order (2 * (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x) : ℝ) / (↑n : ℝ))"
+        }
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled",
+      "type": "{n : ℕ} → [NeZero n] → (Fin n → Fin 3) → ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint",
+      "type_typed": "{n : ℕ} → [NeZero n] → (Fin n → Fin 3) → (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type)",
+      "value": "fun {n : ℕ} [NeZero n] (x : Fin n → Fin 3) =>\n  Set.projIcc 0 1 ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order\n    (2 * ↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x) / ↑n)",
+      "value_typed": "fun {n : ℕ} [NeZero n] (x : Fin n → Fin 3) =>\n  Set.projIcc 0 1 ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order\n    (2 * (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x) : ℝ) / (↑n : ℝ))"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign",
+      "type": "(k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts) → ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℤ",
+      "value": "fun (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts)\n    (i : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k) =>\n  have a := Sum.elim (fun (x : Fin k.1) => 1) (Sum.elim (fun (x : Fin k.2.1) => -1) fun (x : Fin k.2.2) => 0) i;\n  if k.1 < k.2.1 then -a else a"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike",
+      "type": "ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple → Fin 3 → ℝ",
+      "value": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (a : Fin 3) =>\n  if ↑p (a + 1) ≤ 1 / 2 then ↑n * ↑p a ^ 2 * ↑p (a + 1) else 0",
+      "value_typed": "fun (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (a : Fin 3) =>\n  if (↑p : Fin 3 → ℝ) (a + 1) ≤ 1 / 2 then (↑n : ℝ) * (↑p : Fin 3 → ℝ) a ^ 2 * (↑p : Fin 3 → ℝ) (a + 1) else 0"
+    },
+    {
+      "equations": [
+        {
+          "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.step.eq_1",
+          "statement": "∀ {n : ℕ} [inst : NeZero n] (x : Fin n → Fin 3) (i : Fin n), ClosedDiskPhaseDiagramRandomThreeColorCyclic.step x i = if x (i - 1) = x i + 1 ∨ x (i + 1) = x i + 1 then x i + 1 else x i"
+        }
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.step",
+      "type": "{n : ℕ} → [NeZero n] → (Fin n → Fin 3) → Fin n → Fin 3",
+      "value": "fun {n : ℕ} [NeZero n] (x : Fin n → Fin 3) (i : Fin n) =>\n  if x (i - 1) = x i + 1 ∨ x (i + 1) = x i + 1 then x i + 1 else x i"
+    },
+    {
+      "equations": [
+        {
+          "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax.eq_1",
+          "statement": "∀ (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts) (x : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℝ), ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax k x = ⨆ (i : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k), if ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign k i = 1 then 0 else ⨅ (j : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k), if ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign k j = 1 ∨ ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign k i = 0 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign k j = 0 then if ClosedDiskPhaseDiagramRandomThreeColorCyclic.balance k x i j = 0 then Set.projIcc 0 1 ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order (ClosedDiskPhaseDiagramRandomThreeColorCyclic.arc k x i j) else 1 else 1"
+        }
+      ],
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax",
+      "type": "(k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts) →\n  (ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℝ) → ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint",
+      "type_typed": "(k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts) →\n  (ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℝ) →\n    (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type)",
+      "value": "fun (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts)\n    (x : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k → ℝ) =>\n  ⨆ (i : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k),\n    if ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign k i = 1 then 0\n    else\n      ⨅ (j : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k),\n        if\n            ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign k j = 1 ∨\n              ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign k i = 0 ∧\n                ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign k j = 0 then\n          if ClosedDiskPhaseDiagramRandomThreeColorCyclic.balance k x i j = 0 then\n            Set.projIcc 0 1 ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order\n              (ClosedDiskPhaseDiagramRandomThreeColorCyclic.arc k x i j)\n          else 1\n        else 1"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau",
+      "type": "{n : ℕ} → [NeZero n] → (Fin n → Fin 3) → ℕ",
+      "value": "fun {n : ℕ} [NeZero n] (x : Fin n → Fin 3) =>\n  sInf\n    {t : ℕ |\n      ∃ (s : ℕ),\n        0 < s ∧\n          ClosedDiskPhaseDiagramRandomThreeColorCyclic.step^[t + s] x =\n            ClosedDiskPhaseDiagramRandomThreeColorCyclic.step^[t] x}"
+    },
+    {
+      "kind": "def",
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding",
+      "type": "{n : ℕ} → [NeZero n] → (Fin n → Fin 3) → ℤ",
+      "value": "fun {n : ℕ} [NeZero n] (x : Fin n → Fin 3) => ∑ i : Fin n, ClosedDiskPhaseDiagramRandomThreeColorCyclic.edge x i"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne",
+      "details": [
+        "tsum"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_extension",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_prob",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_product_prob",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_pair",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Int"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+      "details": [
+        "Int.toNat",
+        "Int.toNat at HMod.hMod"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_bound",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Complex"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_atoms",
+      "details": [
+        "intervalIntegral"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.height",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Int"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.height",
+      "details": [
+        "Int.toNat",
+        "Int.toNat at HMod.hMod"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf",
+      "details": [
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece",
+      "details": [
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.left_density",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.longestReturn",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf",
+      "details": [
+        "Real.toNNReal"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase.eq_1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.step",
+      "details": [
+        "HSub.hSub at Fin"
+      ],
+      "kind": "truncating_sub"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax",
+      "details": [
+        "iInf",
+        "iSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_extension",
+      "statement": "(∀ (w : ℝ), HasSum (fun (k : ℕ) => (w / 2) ^ (2 * k + 1) / (↑k.factorial * ↑(k + 1).factorial)) (ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne w)) ∧ ∀ (a : NNReal), ContinuousOn (ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio ↑a) (Set.Icc 0 1) ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio (↑a) 1 = ↑a",
+      "statement_sha256": "d821fa1a92b034b7ba0f806211167dd7c9e690751db88327b5dfc1cd40602f34",
+      "statement_typed": "(∀ (w : ℝ), HasSum (fun (k : ℕ) => (w / 2) ^ (2 * k + 1) / ((↑k.factorial : ℝ) * (↑(k + 1).factorial : ℝ))) (ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne w)) ∧ ∀ (a : NNReal), ContinuousOn (ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio (↑a : ℝ)) (Set.Icc 0 1) ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio (↑a : ℝ) 1 = (↑a : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_prob",
+      "statement": "∀ (j : ℕ), MeasureTheory.IsProbabilityMeasure (ProbabilityTheory.betaMeasure (1 / 2) ((↑j + 1) / 2))",
+      "statement_sha256": "5f069dacdd449d0bbee6890c03a64ef4b3c3bd1dbe58ca17bbc637ef22151edd",
+      "statement_typed": "∀ (j : ℕ), MeasureTheory.IsProbabilityMeasure (ProbabilityTheory.betaMeasure (1 / 2) (((↑j : ℝ) + 1) / 2))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_product_prob",
+      "statement": "MeasureTheory.IsProbabilityMeasure (MeasureTheory.Measure.infinitePi fun (j : ℕ) => ProbabilityTheory.betaMeasure (1 / 2) ((↑j + 1) / 2))",
+      "statement_sha256": "6816379f7cab2689df199ca6db5402ec308db4ac636fd2b0437097d1b7938e35",
+      "statement_typed": "MeasureTheory.IsProbabilityMeasure (MeasureTheory.Measure.infinitePi fun (j : ℕ) => ProbabilityTheory.betaMeasure (1 / 2) (((↑j : ℝ) + 1) / 2))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution",
+      "statement": "∀ (b : NNReal),\n  have P := ↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike 0 b);\n  have m := ↑b;\n  (∀ x ∈ Set.Ioo 0 1, P.real {t : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint | ↑t ≤ x} = 1 + ∑ j ∈ Finset.Ico 1 ⌈1 / x⌉₊, (-1) ^ j * m ^ j * (1 - ↑j * x) ^ (j - 1) / ↑j.factorial * Real.exp (-m * ↑j * x)) ∧ ∀ x ∈ Set.Ico (1 / 2) 1, P.real {t : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint | x < ↑t} = m * Real.exp (-m * x)",
+      "statement_sha256": "e53918f451d5472ebad7d11b8d848620b950b0743efb302a5d0a182785376220",
+      "statement_typed": "∀ (b : NNReal),\n  have P := (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike 0 b) : MeasureTheory.Measure (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type));\n  have m := (↑b : ℝ);\n  (∀ x ∈ Set.Ioo 0 1, P.real {t : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) | (↑t : ℝ) ≤ x} = 1 + ∑ j ∈ Finset.Ico 1 ⌈1 / x⌉₊, (-1) ^ j * m ^ j * (1 - (↑j : ℝ) * x) ^ (j - 1) / (↑j.factorial : ℝ) * Real.exp (-m * (↑j : ℝ) * x)) ∧ ∀ x ∈ Set.Ico (1 / 2) 1, P.real {t : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) | x < (↑t : ℝ)} = m * Real.exp (-m * x)"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.center_limit",
+      "statement": "∀ (a b : ℕ → NNReal), Filter.Tendsto a Filter.atTop Filter.atTop → Filter.Tendsto (fun (k : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike (a k) (b k)) Filter.atTop (nhds ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty)",
+      "statement_sha256": "76274010372a614fed5a8eec7f38c85326d329569b1606a025bb9929c6f394c8"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_pair",
+      "statement": "∀ (c : NNReal),\n  0 < c →\n    have δ := ⟨MeasureTheory.Measure.dirac 0, ⋯⟩;\n    ∃ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (q : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), (∀ (n : ℕ), max 3 ⌈↑c⌉₊ ≤ n → ↑(p n) = ![1 - ↑c / ↑n, 0, ↑c / ↑n] ∧ ↑(q n) = ![1 - ↑c / ↑n, ↑c / ↑n, 0] ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n (p n) = 0 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n (q n) = 0 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.minCount n (p n) = 0 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.minCount n (q n) = 0) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds δ) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (q n)) Filter.atTop (nhds (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike 0 c)) ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike 0 c ≠ δ",
+      "statement_sha256": "92cae02972ea4a83afd070da802fd4f7cf84d0d721a65e7f32636a3eae209808",
+      "statement_typed": "∀ (c : NNReal),\n  0 < c →\n    have δ := ⟨MeasureTheory.Measure.dirac 0, ⋯⟩;\n    ∃ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (q : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), (∀ (n : ℕ), max 3 ⌈(↑c : ℝ)⌉₊ ≤ n → (↑(p n) : Fin 3 → ℝ) = ![1 - (↑c : ℝ) / (↑n : ℝ), 0, (↑c : ℝ) / (↑n : ℝ)] ∧ (↑(q n) : Fin 3 → ℝ) = ![1 - (↑c : ℝ) / (↑n : ℝ), (↑c : ℝ) / (↑n : ℝ), 0] ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n (p n) = 0 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n (q n) = 0 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.minCount n (p n) = 0 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.minCount n (q n) = 0) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds δ) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (q n)) Filter.atTop (nhds (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike 0 c)) ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike 0 c ≠ δ"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.circle_prob",
+      "statement": "MeasureTheory.IsProbabilityMeasure (MeasureTheory.volume.restrict (Set.Ico 0 1))",
+      "statement_sha256": "615c18596ca2f325d674bc8359b84e1ccfe4cb1d788e6cb985a031e8f6e07dfb"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.color_sum",
+      "statement": "∀ (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), ∑ i : Fin 3, ENNReal.ofReal (↑p i) = 1",
+      "statement_sha256": "a75fd6ef1f0a29861f38aa82063b823de85c5ff7caabda5e5779a627686c2f5d",
+      "statement_typed": "∀ (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), ∑ i : Fin 3, ENNReal.ofReal ((↑p : Fin 3 → ℝ) i) = 1"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.complete_realization",
+      "statement": "∀ (z : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk), ∃ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), (∀ (n : ℕ), ↑(p n) = ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights z n) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant n (p n)) Filter.atTop (nhds z) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds (ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskLaw z))",
+      "statement_sha256": "6e23db2192626417c5a20f90d05334b4c98227967a85b32f80b9dc2845458638",
+      "statement_typed": "∀ (z : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)), ∃ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), (∀ (n : ℕ), (↑(p n) : Fin 3 → ℝ) = ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights z n) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant n (p n)) Filter.atTop (nhds z) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds (ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskLaw z))"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ",
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+      "statement": "∀ (n : ℕ) [inst : NeZero n],\n  3 ≤ n →\n    ∀ (x : Fin n → Fin 3),\n      have h := ClosedDiskPhaseDiagramRandomThreeColorCyclic.height x;\n      IsLeast {t : ℕ | ∃ (s : ℕ), 0 < s ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.step^[t + s] x = ClosedDiskPhaseDiagramRandomThreeColorCyclic.step^[t] x} (ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x) ∧ 3 ∣ ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding x ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding (ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented x) = |ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding x| ∧ (∀ (i : ℤ), h (i + 1) - h i = ClosedDiskPhaseDiagramRandomThreeColorCyclic.edge (ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented x) (Fin.ofNat n (i % ↑n).toNat)) ∧ (∀ (i : ℤ), h (i + ↑n) = h i + |ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding x|) ∧ (ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h).Nonempty ∧ (∀ (i : ℤ), i + ↑n ∈ ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h ↔ i ∈ ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h) ∧ IsGreatest (ClosedDiskPhaseDiagramRandomThreeColorCyclic.recordGaps h) (sSup (ClosedDiskPhaseDiagramRandomThreeColorCyclic.recordGaps h)) ∧ (∀ (i : ℤ), h (i + 1) = h i - 1 → IsLeast {r : ℕ | 0 < r ∧ h (i + ↑r) = h i} (ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn h i) ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn h i ≤ n) ∧ IsGreatest (insert 0 {r : ℕ | ∃ (i : ℤ), h (i + 1) = h i - 1 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn h i = r}) (ClosedDiskPhaseDiagramRandomThreeColorCyclic.longestReturn h) ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x = sSup (ClosedDiskPhaseDiagramRandomThreeColorCyclic.recordGaps h) / 2 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x = ClosedDiskPhaseDiagramRandomThreeColorCyclic.longestReturn h / 2 ∧ 2 * ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x ≤ n ∧ ↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled x) = 2 * ↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x) / ↑n",
+      "statement_sha256": "a60759fc323960830869b6b0542aa4925c3fbea4502c099cff3744b747af82c1",
+      "statement_typed": "∀ (n : ℕ) [inst : NeZero n],\n  3 ≤ n →\n    ∀ (x : Fin n → Fin 3),\n      have h := ClosedDiskPhaseDiagramRandomThreeColorCyclic.height x;\n      IsLeast {t : ℕ | ∃ (s : ℕ), 0 < s ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.step^[t + s] x = ClosedDiskPhaseDiagramRandomThreeColorCyclic.step^[t] x} (ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x) ∧ 3 ∣ ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding x ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding (ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented x) = |ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding x| ∧ (∀ (i : ℤ), h (i + 1) - h i = ClosedDiskPhaseDiagramRandomThreeColorCyclic.edge (ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented x) (Fin.ofNat n (i % (↑n : ℤ)).toNat)) ∧ (∀ (i : ℤ), h (i + (↑n : ℤ)) = h i + |ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding x|) ∧ (ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h).Nonempty ∧ (∀ (i : ℤ), i + (↑n : ℤ) ∈ ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h ↔ i ∈ ClosedDiskPhaseDiagramRandomThreeColorCyclic.records h) ∧ IsGreatest (ClosedDiskPhaseDiagramRandomThreeColorCyclic.recordGaps h) (sSup (ClosedDiskPhaseDiagramRandomThreeColorCyclic.recordGaps h)) ∧ (∀ (i : ℤ), h (i + 1) = h i - 1 → IsLeast {r : ℕ | 0 < r ∧ h (i + (↑r : ℤ)) = h i} (ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn h i) ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn h i ≤ n) ∧ IsGreatest (insert 0 {r : ℕ | ∃ (i : ℤ), h (i + 1) = h i - 1 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn h i = r}) (ClosedDiskPhaseDiagramRandomThreeColorCyclic.longestReturn h) ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x = sSup (ClosedDiskPhaseDiagramRandomThreeColorCyclic.recordGaps h) / 2 ∧ ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x = ClosedDiskPhaseDiagramRandomThreeColorCyclic.longestReturn h / 2 ∧ 2 * ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x ≤ n ∧ (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled x) : ℝ) = 2 * (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau x) : ℝ) / (↑n : ℝ)"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_bound",
+      "statement": "∀ (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase n p / ↑(1 + ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n p) ∈ Metric.closedBall 0 1",
+      "statement_sha256": "0efb0f55b7b2beaf3c54eb83f771140950ce708326d69f7d88062615ffc36171",
+      "statement_typed": "∀ (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase n p / (↑(1 + ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n p) : ℂ) ∈ Metric.closedBall 0 1"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_identifiability",
+      "statement": "(∃ (L : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk ≃ₜ ↑(Set.range ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskLaw)), ∀ (z : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk), ↑(L z) = ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskLaw z) ∧ (∀ (a b c d : NNReal), ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a b = ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike c d ↔ (a, b) = (c, d)) ∧ ∀ (a b : NNReal), ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a b ≠ ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty",
+      "statement_sha256": "694d7e857baabf96f221704f9e2bc9f8816cfafe456c46701bbe7f08ac971cf8",
+      "statement_typed": "(∃ (L : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type) ≃ₜ (↑(Set.range ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskLaw) : Type)), ∀ (z : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)), (↑((L : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type) → (↑(Set.range ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskLaw) : Type)) z) : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law) = ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskLaw z) ∧ (∀ (a b c d : NNReal), ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a b = ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike c d ↔ (a, b) = (c, d)) ∧ ∀ (a b : NNReal), ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a b ≠ ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_atoms",
+      "statement": "∀ (a b : NNReal),\n  have P := ↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a b);\n  have l := ↑a;\n  have m := ↑b;\n  (∀ (x : ℝ), x ≠ 0 → x ≠ 1 → P {t : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint | ↑t = x} = 0) ∧ ContinuousOn (fun (x : ℝ) => P.real {t : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint | ↑t ≤ x}) (Set.Ioo 0 1) ∧ P.real {0} = Real.exp (-m) * (2 * Real.exp (-l) - Real.exp (-2 * l)) ∧ 0 < P.real {0} ∧ P.real {1} = Real.exp (-2 * l) * (m * Real.exp (-m) + l * m * ∫ (x : ℝ) in 0..1, x * Real.exp (-m * x) * ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio l x) ∧ (0 < P.real {1} ↔ 0 < b)",
+      "statement_sha256": "f99763429e10bc11717c8b4fe8aba737cdde8d94313c441e3a728eaa71600d4b",
+      "statement_typed": "∀ (a b : NNReal),\n  have P := (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a b) : MeasureTheory.Measure (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type));\n  have l := (↑a : ℝ);\n  have m := (↑b : ℝ);\n  (∀ (x : ℝ), x ≠ 0 → x ≠ 1 → (P : Set (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) → ENNReal) {t : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) | (↑t : ℝ) = x} = 0) ∧ ContinuousOn (fun (x : ℝ) => P.real {t : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) | (↑t : ℝ) ≤ x}) (Set.Ioo 0 1) ∧ P.real {0} = Real.exp (-m) * (2 * Real.exp (-l) - Real.exp (-2 * l)) ∧ 0 < P.real {0} ∧ P.real {1} = Real.exp (-2 * l) * (m * Real.exp (-m) + l * m * ∫ (x : ℝ) in 0..1, x * Real.exp (-m * x) * ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio l x) ∧ (0 < P.real {1} ↔ 0 < b)"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.iid_prob",
+      "statement": "∀ (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), MeasureTheory.IsProbabilityMeasure (MeasureTheory.Measure.pi fun (x : Fin n) => (PMF.ofFintype (fun (i : Fin 3) => ENNReal.ofReal (↑p i)) ⋯).toMeasure)",
+      "statement_sha256": "2d9fa69689c4da27f06328bd8ee37913f510e8b8c874ba236ed2d8ac7335e3fa",
+      "statement_typed": "∀ (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), MeasureTheory.IsProbabilityMeasure (MeasureTheory.Measure.pi fun (x : Fin n) => (PMF.ofFintype (fun (i : Fin 3) => ENNReal.ofReal ((↑p : Fin 3 → ℝ) i)) ⋯).toMeasure)"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution",
+      "statement": "have P := ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty;\nP {t : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint | 0 < ↑t ∧ ↑t < 1} = 1 ∧ (∀ (x : ℝ), P {t : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint | ↑t = x} = 0) ∧ (Continuous fun (x : ℝ) => P.real {t : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint | ↑t ≤ x}) ∧ ∀ x ∈ Set.Icc (1 / 2) 1, P.real {t : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint | x < ↑t} = 2 / Real.pi * √((1 - x) / x)",
+      "statement_sha256": "1437c29acd7b46b3d6651068afaa3967cf6fa64d415847e0efa5a1e05f920cf9",
+      "statement_typed": "have P := (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty : MeasureTheory.Measure (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type));\n(P : Set (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) → ENNReal) {t : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) | 0 < (↑t : ℝ) ∧ (↑t : ℝ) < 1} = 1 ∧ (∀ (x : ℝ), (P : Set (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) → ENNReal) {t : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) | (↑t : ℝ) = x} = 0) ∧ (Continuous fun (x : ℝ) => P.real {t : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) | (↑t : ℝ) ≤ x}) ∧ ∀ x ∈ Set.Icc (1 / 2) 1, P.real {t : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) | x < (↑t : ℝ)} = 2 / Real.pi * √((1 - x) / x)"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_winding_iff",
+      "statement": "∀ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty) ↔ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n (p n)) Filter.atTop Filter.atTop",
+      "statement_sha256": "9a58e346cc1547d60a4d5850e7d608765ae40470a070cc3cd70641420703364b"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece_measurable",
+      "statement": "Measurable ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece",
+      "statement_sha256": "f8620d280fe8254311d1a495d40d3cc92a9475addfc1604695fc094569f23320"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.left_density",
+      "statement": "∀ (a b : NNReal),\n  have P := ↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a b);\n  have l := ↑a;\n  have m := ↑b;\n  Filter.Tendsto (fun (ε : ℝ) => P.real {t : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint | 1 - ε < ↑t ∧ ↑t < 1} / ε) (nhdsWithin 0 (Set.Ioi 0)) (nhds (l * Real.exp (-2 * l) * ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne (2 * l) + (2 * l + m) * P.real {1}))",
+      "statement_sha256": "168ec47f9486ad9ff7c7408165fa36d29c58acdcc64f9347395060dab6880b5f",
+      "statement_typed": "∀ (a b : NNReal),\n  have P := (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a b) : MeasureTheory.Measure (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type));\n  have l := (↑a : ℝ);\n  have m := (↑b : ℝ);\n  Filter.Tendsto (fun (ε : ℝ) => P.real {t : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type) | 1 - ε < (↑t : ℝ) ∧ (↑t : ℝ) < 1} / ε) (nhdsWithin 0 (Set.Ioi 0)) (nhds (l * Real.exp (-2 * l) * ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne (2 * l) + (2 * l + m) * P.real {1}))"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.mixture_prob",
+      "statement": "∀ (a b : NNReal), MeasureTheory.IsProbabilityMeasure (((ProbabilityTheory.poissonMeasure a).prod ((ProbabilityTheory.poissonMeasure a).prod (ProbabilityTheory.poissonMeasure b))).bind fun (k : ℕ × ℕ × ℕ) => ↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.conditionalLaw k))",
+      "statement_sha256": "d1ff31a16389cf75a52b506b83908c41d5ebda2a0aec973078d4fde891900da6",
+      "statement_typed": "∀ (a b : NNReal), MeasureTheory.IsProbabilityMeasure (((ProbabilityTheory.poissonMeasure a).prod ((ProbabilityTheory.poissonMeasure a).prod (ProbabilityTheory.poissonMeasure b))).bind fun (k : ℕ × ℕ × ℕ) => (↑(ClosedDiskPhaseDiagramRandomThreeColorCyclic.conditionalLaw k) : MeasureTheory.Measure (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.TimePoint : Type)))"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.positions_prob",
+      "statement": "∀ (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts), MeasureTheory.IsProbabilityMeasure (MeasureTheory.Measure.pi fun (x : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Mark k) => MeasureTheory.volume.restrict (Set.Ico 0 1))",
+      "statement_sha256": "1089741089b77c03e434474467b36421bc9f0c1642209f51756ec13dd996f17f"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.rotation_invariance",
+      "statement": "∀ (n : ℕ), 3 ≤ n → ∀ (p q : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (r : Fin 3), (∀ (a : Fin 3), ↑q a = ↑p (a + r)) → ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant n q = ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant n p",
+      "statement_sha256": "b72c2ffc621a590d64be46c45d422e81520491547bbdb009d115024e9554855a",
+      "statement_typed": "∀ (n : ℕ), 3 ≤ n → ∀ (p q : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (r : Fin 3), (∀ (a : Fin 3), (↑q : Fin 3 → ℝ) a = (↑p : Fin 3 → ℝ) (a + r)) → ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant n q = ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant n p"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_free_iff",
+      "statement": "∀ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (a : NNReal), 0 < a → (Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a 0)) ↔ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n (p n)) Filter.atTop (nhds ↑a) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.minCount n (p n)) Filter.atTop Filter.atTop)",
+      "statement_sha256": "b210485fc6dcda47c17b8a36cb86d3aadfc40e143e33f2171af12b55b744c5a8",
+      "statement_typed": "∀ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (a : NNReal), 0 < a → (Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a 0)) ↔ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n (p n)) Filter.atTop (nhds (↑a : ℝ)) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.minCount n (p n)) Filter.atTop Filter.atTop)"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_limits",
+      "statement": "∀ (a : NNReal), Filter.Tendsto (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a) (nhdsWithin 0 (Set.Ioi 0)) (nhds (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a 0)) ∧ Filter.Tendsto (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a) Filter.atTop (nhds (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike a 0))",
+      "statement_sha256": "48c567d281f58bbf6a413789c45fb13c2e3501b6fd6030707e6eef0382b86d03"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax_measurable",
+      "statement": "∀ (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts), Measurable (ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax k)",
+      "statement_sha256": "41bea77ef745e3c5d568e73fddb024cac5a047a39b85b150f624a4453cfefc66"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.subsequence_classification",
+      "statement": "∀ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (ν : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law) (f : ℕ → ℕ), StrictMono f → (Filter.Tendsto (fun (k : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient (f k) (p (f k))) Filter.atTop (nhds ν) ↔ ∃ (z : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk), Filter.Tendsto (fun (k : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant (f k) (p (f k))) Filter.atTop (nhds z) ∧ ν = ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskLaw z)",
+      "statement_sha256": "f047675ee1673feeff8251d38e00285c5f3818a2f008db090e94c5fb5870841a",
+      "statement_typed": "∀ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (ν : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law) (f : ℕ → ℕ), StrictMono f → (Filter.Tendsto (fun (k : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient (f k) (p (f k))) Filter.atTop (nhds ν) ↔ ∃ (z : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)), Filter.Tendsto (fun (k : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant (f k) (p (f k))) Filter.atTop (nhds z) ∧ ν = ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskLaw z)"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.three_color_cyclic_ca_closed_disk_classification",
+      "statement": "∃ (L : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk ≃ₜ ClosedDiskPhaseDiagramRandomThreeColorCyclic.LimitSpace), ↑(L 0) = ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty ∧ (∀ (z : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk), z ≠ 0 → ↑(L z) = ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z) (ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z)) ∧ ∀ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (ν : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law), Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds ν) ↔ ∃ (z : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk), Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant n (p n)) Filter.atTop (nhds z) ∧ ν = ↑(L z)",
+      "statement_sha256": "53c78a3813a2d3947ab05628d3aa597f7312d7ac25a2a863d3fabb8214c09aa2",
+      "statement_typed": "∃ (L : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type) ≃ₜ ClosedDiskPhaseDiagramRandomThreeColorCyclic.LimitSpace), (↑((L : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type) → ClosedDiskPhaseDiagramRandomThreeColorCyclic.LimitSpace) 0) : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law) = ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty ∧ (∀ (z : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)), z ≠ 0 → (↑((L : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type) → ClosedDiskPhaseDiagramRandomThreeColorCyclic.LimitSpace) z) : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law) = ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike (ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf z) (ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf z)) ∧ ∀ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (ν : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law), Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds ν) ↔ ∃ (z : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type)), Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant n (p n)) Filter.atTop (nhds z) ∧ ν = (↑((L : (↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk : Type) → ClosedDiskPhaseDiagramRandomThreeColorCyclic.LimitSpace) z) : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law)"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order",
+      "statement": "0 ≤ 1",
+      "statement_sha256": "ebc0028fdbc52163787db4884609b72422b2fbb4deb65150b2b9eb2967980dee"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_dirac_prob",
+      "statement": "MeasureTheory.IsProbabilityMeasure (MeasureTheory.Measure.dirac 0)",
+      "statement_sha256": "ac63461b7ae4b4dfbd8b73dee890d5769b2e751207478fb7134123504292785d"
+    },
+    {
+      "name": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_winding_iff",
+      "statement": "∀ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple),\n  have δ := ⟨MeasureTheory.Measure.dirac 0, ⋯⟩;\n  ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawStepSpike 0 0 = δ ∧ (Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds δ) ↔ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n (p n)) Filter.atTop (nhds 0) ∧ Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase n (p n)) Filter.atTop (nhds 1)) ∧ (Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity n (p n)) Filter.atTop (nhds 0) → Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.minCount n (p n)) Filter.atTop Filter.atTop → Filter.Tendsto (fun (n : ℕ) => ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawScaledTransient n (p n)) Filter.atTop (nhds δ))",
+      "statement_sha256": "248d8df9ba2d88dc30dbbd6c9ac2fd9d56158f9711fbd18fca317743f878c7b1"
+    }
+  ]
+}

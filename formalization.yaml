@@ -1,0 +1,485 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Closed-Disk Phase Diagram for 3-Color Cyclic CA Transients
+  description: Lean proves the exact transient formula for the synchronous nearest-neighbor three-
+    color cyclic automaton on rings of size at least three. For i.i.d. colors with arbitrary size-
+    dependent probabilities, the attainable weak limits of twice the transient divided by ring size
+    form a closed disk. A complex invariant characterizes convergence. The center is the law of the
+    largest fragment of an independent beta stick construction. Generated and checked by AI systems.
+    No human mathematician has yet refereed the proof.
+    https://mathdiscoveries.org/results/closed-disk-phase-diagram-for-3-color-cyclic-ca
+  authors:
+  - Tyler B. Hughes
+  license: Apache-2.0
+  responsible_maintainers:
+  - Tyler B. Hughes
+classification:
+  arxiv:
+  - math.PR
+  - math.DS
+  msc2020:
+  - 37B15
+  - 60F05
+  - 60G55
+sources:
+- title: Closed-Disk Phase Diagram for 3-Color Cyclic CA Transients
+  authors:
+  - Tyler B. Hughes
+  id: "https://doi.org/10.5281/zenodo.25816947"
+  type: paper
+  location: "https://doi.org/10.5281/zenodo.25816947"
+  relationship: formalizes
+  author_endorsement: participated
+  note: "Theorem \"Exact deterministic transient\" is proved in deterministic_transient. Proposition \"Cyclic rotation invariance\" is proved in rotation_invariance. Theorem \"Closed-disk classification\" is proved in three_color_cyclic_ca_closed_disk_classification. Theorem \"Global identifiability and disk homeomorphism\" is proved in disk_identifiability. Proposition \"Seam gluing across spike limits\" is proved in spike_limits. Proposition \"Center limit for arbitrary spike rates\" is proved in center_limit. Theorem \"Complete explicit realization\" is proved in complete_realization. Theorem \"Subsequential convergence criterion\" is proved in subsequence_classification. Corollary \"Infinite-winding characterization\" is proved in infinite_winding_iff. Corollary \"Positive spike-free dichotomy\" is proved in spike_free_iff. Corollary \"Zero-winding criterion\" is proved in zero_winding_iff. Proposition \"Chiral zero-winding pair\" is proved in chiral_pair. Proposition \"Bessel series and removable endpoint\" is proved in bessel_extension. Theorem \"Dual atoms and interior continuity\" is proved in finite_atoms. Theorem \"Left-limit density at 1⁻\" is proved in left_density. Theorem \"Zero-winding boundary law\" is proved in boundary_distribution. Theorem \"Central stick-breaking law, after Handa and Pitman–Yor\" is proved in infinite_distribution. Companion page: https://mathdiscoveries.org/results/closed-disk-phase-diagram-for-3-color-cyclic-ca."
+- title: The two-parameter Poisson-Dirichlet distribution derived from a stable subordinator
+  authors:
+  - Jim Pitman
+  - Marc Yor
+  id: https://doi.org/10.1214/aop/1024404422
+  type: paper
+  location: Definition 1 and equation (6), Annals of Probability 25 (1997)
+  relationship: adapts
+  author_endorsement: n/a
+  note: The construction of lawLInfty uses the stick lengths at parameters (1/2, 0). Taking their
+    supremum makes sorting unnecessary. Also available at https://www.stat.berkeley.edu/~pitman/433.pdf.
+- title: The two-parameter Poisson–Dirichlet point process
+  authors:
+  - Kenji Handa
+  id: https://doi.org/10.3150/08-BEJ180
+  type: paper
+  location: Theorem 5.4 and equation (4.4)
+  relationship: independently-proves
+  author_endorsement: n/a
+  note: 'All of infinite_distribution is a specialization at parameters (1/2, 0): full mass on (0,1),
+    absence of atoms, a continuous distribution function and the upper tail on [1/2, 1]. The Lean proof
+    obtains the tail from moments of the fragments and polynomial approximation. Also arXiv:0705.3496.'
+- title: Solution to a geometrical problem in probability
+  authors:
+  - W. L. Stevens
+  id: https://doi.org/10.1111/j.1469-1809.1939.tb02216.x
+  type: paper
+  location: Annals of Eugenics 9 (1939), 315–320
+  relationship: independently-proves
+  author_endorsement: n/a
+  note: Lean independently proves the fixed-count circle coverage formula in conditional_coverage (FixedCoverage.lean) and mixes it over Poisson counts for boundary_distribution; Stevens (1939) was compared from bibliographic records only.
+- title: Covering the circle with random arcs of random sizes
+  authors:
+  - Andrew F. Siegel
+  - Lars Holst
+  id: https://doi.org/10.2307/3213488
+  type: paper
+  location: Journal of Applied Probability (1982)
+  relationship: background
+  author_endorsement: n/a
+  note: Background on circle covering with random arcs extending Stevens's fixed equal-arc formula, compared from its abstract only.
+- title: Martingale Central Limit Theorems
+  authors:
+  - B. M. Brown
+  id: https://doi.org/10.1214/aoms/1177693494
+  type: paper
+  location: Annals of Mathematical Statistics 42 (1971)
+  relationship: adapts
+  author_endorsement: n/a
+  note: An earlier written proof uses the martingale invariance principle toward infinite_winding_iff.
+    Lean replaces this step by counting sign words in high_forward.
+- title: Convergence of Probability Measures
+  authors:
+  - Patrick Billingsley
+  id: https://doi.org/10.1002/9780470316962
+  type: book
+  location: Wiley Series in Probability and Statistics, second edition (1999)
+  relationship: adapts
+  author_endorsement: n/a
+  note: An earlier written proof also cites this martingale invariance principle toward infinite_winding_iff.
+    Lean replaces this step by counting sign words in high_forward.
+- title: "The longest excursion of stochastic processes in nonequilibrium systems"
+  authors:
+    - "Claude Godrèche"
+    - "Satya N. Majumdar"
+    - "Gregory Schehr"
+  id: "arXiv:0903.3414"
+  type: paper
+  location: "https://arxiv.org/abs/0903.3414"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Entry times in automata with simple defect dynamics"
+  authors:
+    - "Benjamin Hellouin de Menibus"
+    - "Mathieu Sablik"
+  id: "arXiv:1208.2757"
+  type: paper
+  location: "https://arxiv.org/abs/1208.2757"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Universal statistics of longest lasting records of random walks and Lévy flights"
+  authors:
+    - "Claude Godrèche"
+    - "Satya N. Majumdar"
+    - "Gregory Schehr"
+  id: "arXiv:1403.6187"
+  type: paper
+  location: "https://arxiv.org/abs/1403.6187"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Record statistics for random walk bridges"
+  authors:
+    - "Claude Godrèche"
+    - "Satya N. Majumdar"
+    - "Gregory Schehr"
+  id: "arXiv:1505.06053"
+  type: paper
+  location: "https://arxiv.org/abs/1505.06053"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Ages of records in random walks"
+  authors:
+    - "Réka Szabó"
+    - "Bálint Vető"
+  id: "arXiv:1510.01152"
+  type: paper
+  location: "https://arxiv.org/abs/1510.01152"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Self-organisation in cellular automata with coalescent particles: qualitative and quantitative approaches"
+  authors:
+    - "Benjamin Hellouin de Menibus"
+    - "Mathieu Sablik"
+  id: "arXiv:1602.06093"
+  type: paper
+  location: "https://arxiv.org/abs/1602.06093"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Limiting behavior of 3-color excitable media on arbitrary graphs"
+  authors:
+    - "Janko Gravner"
+    - "Hanbaek Lyu"
+    - "David Sivakoff"
+  id: "arXiv:1610.07320"
+  type: paper
+  location: "https://arxiv.org/abs/1610.07320"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Longest interval between zeros of the tied-down random walk, the Brownian bridge and related renewal processes"
+  authors:
+    - "Claude Godrèche"
+  id: "arXiv:1611.01434"
+  type: paper
+  location: "https://arxiv.org/abs/1611.01434"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Phase transition in one-dimensional excitable media with variable interaction range"
+  authors:
+    - "Ander Aguirre"
+    - "Hanbaek Lyu"
+    - "David Sivakoff"
+  id: "arXiv:1701.00319"
+  type: paper
+  location: "https://arxiv.org/abs/1701.00319"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Persistence of sums of correlated increments and clustering in cellular automata"
+  authors:
+    - "Hanbaek Lyu"
+    - "David Sivakoff"
+  id: "arXiv:1706.08117"
+  type: paper
+  location: "https://arxiv.org/abs/1706.08117"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Asymptotic behaviour of the one-dimensional \"rock-paper-scissors\" cyclic cellular automaton"
+  authors:
+    - "Benjamin Hellouin de Menibus"
+    - "Yvan Le Borgne"
+  id: "arXiv:1903.12622"
+  type: paper
+  location: "https://arxiv.org/abs/1903.12622"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Equilibrium-like statistical mechanics in space-time for a deterministic traffic model far from equilibrium"
+  authors:
+    - "Aryaman Jha"
+    - "Kurt Wiesenfeld"
+    - "Jorge Laval"
+  id: "arXiv:2602.08991"
+  type: paper
+  location: "https://arxiv.org/abs/2602.08991"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "First-passage processes in a deterministic one-dimensional cellular automaton model of traffic flow"
+  authors:
+    - "Ofer Biham"
+    - "Gilad Hertzberg Rabinovich"
+    - "Eytan Katzav"
+  id: "arXiv:2605.19023"
+  type: paper
+  location: "https://arxiv.org/abs/2605.19023"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Symmetry-resolved periods in a cyclic-dominance automaton: separating intrinsic from lattice-induced periodicity"
+  authors:
+    - "Francisco J. Muñoz"
+    - "Juan Carlos Nuño"
+  id: "arXiv:2610.37990"
+  type: paper
+  location: "https://arxiv.org/abs/2610.37990"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Traffic jams and ordering far from thermal equilibrium"
+  authors:
+    - "E. Levine"
+    - "G. Ziv"
+    - "L. Gray"
+    - "D. Mukamel"
+  id: "arXiv:cond-mat/0402071"
+  type: paper
+  location: "https://arxiv.org/abs/cond-mat/0402071"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Spatial organization in cyclic Lotka-Volterra systems"
+  authors:
+    - "L. Frachebourg"
+    - "P. L. Krapivsky"
+    - "E. Ben-Naim"
+  id: "arXiv:cond-mat/9606069"
+  type: paper
+  location: "https://arxiv.org/abs/cond-mat/9606069"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Exact Solution of Two-Species Ballistic Annihilation with General Pair-Reaction Probability"
+  authors:
+    - "M. J. E. Richardson"
+  id: "arXiv:cond-mat/9705042"
+  type: paper
+  location: "https://arxiv.org/abs/cond-mat/9705042"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Phase transition for parking blocks, Brownian excursion and coalescence"
+  authors:
+    - "Philippe Chassaing"
+    - "Guy Louchard"
+  id: "arXiv:math/0501060"
+  type: paper
+  location: "https://arxiv.org/abs/math/0501060"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Invariant Measures and Convergence for Cellular Automaton 184 and Related Processes"
+  authors:
+    - "Vladimir Belitsky"
+    - "Pablo A. Ferrari"
+  id: "arXiv:math/9811103"
+  type: paper
+  location: "https://arxiv.org/abs/math/9811103"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Dynamics of traffic jams: order and chaos"
+  authors:
+    - "Michael Blank"
+  id: "arXiv:nlin/0101051"
+  type: paper
+  location: "https://arxiv.org/abs/nlin/0101051"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Asymptotic Behavior of Excitable Cellular Automata"
+  authors:
+    - "Richard Durrett"
+    - "David Griffeath"
+  id: "arXiv:patt-sol/9303002"
+  type: paper
+  location: "https://arxiv.org/abs/patt-sol/9303002"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Threshold-Range Scaling of Excitable Cellular Automata"
+  authors:
+    - "Robert Fisch"
+    - "Janko Gravner"
+    - "David Griffeath"
+  id: "arXiv:patt-sol/9304001"
+  type: paper
+  location: "https://arxiv.org/abs/patt-sol/9304001"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Cyclic automata networks on finite graphs"
+  authors:
+    - "Martín Matamala"
+    - "Eric Goles"
+  id: "doi:10.1007/3-540-59175-3_105"
+  type: paper
+  location: "https://doi.org/10.1007/3-540-59175-3_105"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Dynamic behavior of cyclic automata networks"
+  authors:
+    - "Martín Matamala"
+    - "Eric Goles"
+  id: "doi:10.1016/s0166-218x(97)84104-2"
+  type: paper
+  location: "https://doi.org/10.1016/s0166-218x(97)84104-2"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Simple traffic model as a space-time clustering phenomenon"
+  authors:
+    - "Aryaman Jha"
+    - "Kurt Wiesenfeld"
+    - "Garyoung Lee"
+    - "Jorge Laval"
+  id: "doi:10.1103/gx56-gmz9"
+  type: paper
+  location: "https://doi.org/10.1103/gx56-gmz9"
+  relationship: background
+  author_endorsement: not-contacted
+  note: Background on traffic relaxation. The preprint arXiv:2501.08417 was titled Evidence
+    of Non-Equilibrium Critical Phenomena in a Simple Model of Traffic.
+- title: "Clustering in the One-Dimensional Three-Color Cyclic Cellular Automaton"
+  authors:
+    - "Robert Fisch"
+  id: "doi:10.1214/aop/1176989705"
+  type: paper
+  location: "https://doi.org/10.1214/aop/1176989705"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+- title: "Distributions of the Longest Excursions in a Tied Down Simple Random Walk and in a Brownian Bridge"
+  authors:
+    - "Andreas Lindell"
+    - "Lars Holst"
+  id: "doi:10.1239/jap/1197908824"
+  type: paper
+  location: "https://doi.org/10.1239/jap/1197908824"
+  relationship: background
+  author_endorsement: not-contacted
+  note: "Background on related models and limit laws."
+lean:
+  version: leanprover/lean4:v4.35.0
+  mathlib_version: v4.35.0
+  target: ClosedDiskPhaseDiagramRandomThreeColorCyclic
+  challenge_file: Challenge.lean
+  solution_file: Solution.lean
+  comparator_config: comparator.json
+  verify_file: ClosedDiskPhaseDiagramRandomThreeColorCyclic/Verify.lean
+  sanity_file: ClosedDiskPhaseDiagramRandomThreeColorCyclic/Sanity.lean
+verification:
+  status: verified
+  compared_theorems: 17
+  exact_claims: 29
+  total_claims: 29
+  main_claims: 17
+  claims_counted_in: "ClosedDiskPhaseDiagramRandomThreeColorCyclic/receipt.json"
+  sorry_count: 0
+  native_decide_count: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  human_refereed: false
+  disclosure: Generated and checked by AI systems. No human mathematician has yet refereed the proof.
+related_formalizations: []
+status:
+  scope: All 17 statements are proved in the implementation library, including the full
+    classification for arbitrary sequences of i.i.d. color probabilities.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+automation:
+  methods:
+  - method: agent
+    models: []
+    framework: Lean 4 and Mathlib
+    tool_setup: Lake builds the implementation modules and Verify.lean reports the axioms of each declaration
+      explicitly listed there.
+    prompting_notes: Translate the mathematical statements and construct kernel proofs.
+  spend_usd: not tracked
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+fidelity:
+  divergences: The exact deterministic formula uses natural division. The parameter and probability definitions
+    use real and complex coordinates. At diverging intensity the Lean proof counts discrete excursions directly. It bypasses the intermediate Brownian identification.
+review:
+  status: unchecked
+  reviewers: []
+alignment:
+  namespace: ClosedDiskPhaseDiagramRandomThreeColorCyclic
+  theorems:
+  - name: deterministic_transient
+    informal: On any ring of size at least three the transient equals the integer part of half the largest
+      weak-record gap and of half the longest down-step return, with zero for no down-steps.
+  - name: rotation_invariance
+    informal: For rings of size at least three, cyclic relabeling of the probability triple preserves
+      the disk invariant.
+  - name: three_color_cyclic_ca_closed_disk_classification
+    informal: For i.i.d. colors on rings with arbitrary probabilities varying with size, the attainable
+      weak limits of twice the transient divided by size are homeomorphic to the closed disk.
+      Convergence to each law is equivalent to convergence of the coordinate to its corresponding point.
+  - name: disk_identifiability
+    informal: The specified disk map is a homeomorphism onto its image. Finite nonnegative rate pairs
+      give distinct step-and-spike laws for distinct pairs and none gives the central law.
+  - name: spike_limits
+    informal: At each fixed finite nonnegative winding rate the step-and-spike law tends weakly to
+      the spike-free law as the spike rate decreases to zero or tends to infinity.
+  - name: center_limit
+    informal: As winding rates diverge, arbitrary nonnegative spike rates give weak convergence of
+      the step-and-spike laws to the central stick law.
+  - name: complete_realization
+    informal: Each disk point is realized by the indicated i.i.d. probability triples at every size
+      with convergence of the coordinate and of the scaled transient law as size diverges.
+  - name: subsequence_classification
+    informal: The disk criterion for weak convergence of the scaled i.i.d. transient holds along
+      every strictly increasing sequence of ring sizes, with arbitrary probabilities at each size.
+  - name: infinite_winding_iff
+    informal: For i.i.d. colors with arbitrary varying probabilities, the scaled transient converges
+      to the central law in distribution exactly when intensity diverges.
+  - name: spike_free_iff
+    informal: For i.i.d. colors with arbitrary varying probabilities and a positive finite rate,
+      weak convergence of the scaled transient to its spike-free law is equivalent to intensity
+      tending to that rate and divergence of the minimum expected color count.
+  - name: zero_winding_iff
+    informal: For i.i.d. colors with arbitrary varying probabilities, weak convergence of the scaled
+      transient to the point mass at zero is equivalent to vanishing intensity and phase tending
+      to one. Given vanishing intensity, divergence of the minimum expected color count suffices.
+  - name: chiral_pair
+    informal: For c positive and sizes n at least three and at least c, i.i.d. colorings with
+      probability c/n on color one or two and the rest on zero have zero intensity and zero
+      minimum expected count but distinct limiting scaled transient laws.
+  - name: bessel_extension
+    informal: The Bessel series converges at every real argument. The quotient extends continuously over
+      the unit interval with value a at one for every nonnegative parameter a.
+  - name: finite_atoms
+    informal: For finite nonnegative rates the step-and-spike law has the specified endpoint masses,
+      positive at zero and positive at one exactly for positive spike rate, with no other atoms
+      and a continuous distribution function on the open unit interval.
+  - name: left_density
+    informal: For all finite nonnegative rates the mass strictly between one minus epsilon and one
+      divided by epsilon tends to the stated Bessel expression as epsilon decreases to zero.
+  - name: boundary_distribution
+    informal: At winding rate zero and any finite nonnegative spike rate the circle coverage formula
+      holds on the open unit interval with the given upper tail from one half up to but excluding one.
+  - name: infinite_distribution
+    informal: The largest fragment of the independent Beta(1/2, j/2) stick construction starting at
+      j equal to one has an atomless law with full probability on the open unit interval, continuous
+      distribution function and the stated upper tail on the closed interval from one half to one.

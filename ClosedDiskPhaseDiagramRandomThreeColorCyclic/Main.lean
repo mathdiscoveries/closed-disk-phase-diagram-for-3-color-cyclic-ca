@@ -1,0 +1,26 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.Transient
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.Blocks
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.Variation
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.Closure
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.Chiral
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.Rare
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.Identification
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.Punctured
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.CentralLaw
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.Boundary
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.FiniteAtoms
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.LeftDensity
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.ZeroLimit
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.Classification
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.FiniteConverse
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.WordLimit
+public import ClosedDiskPhaseDiagramRandomThreeColorCyclic.DiskTheorem
+
+/-! # Closed-disk classification and distribution formulas for the scaled transient -/

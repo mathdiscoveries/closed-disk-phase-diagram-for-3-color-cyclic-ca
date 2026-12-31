@@ -1,0 +1,381 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "049857a4815427fbfc01087fe77548452b8ac406029b7c667813a0c1438d8216",
+    "lake-manifest.json": "4f6c36d4be868789cd8a1416bb0b5b56f7c5689cab81fe08529c1c10089c4ea7",
+    "lakefile.toml": "0873646f7afa5c54163adabdcb3e288c158eec66f7eeb95d4a8452abbb979678",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "fd57158ec5e28342090abc1a741b8620df68e86776823a4608674336721edbea",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne",
+        "details": [
+          "tsum"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_extension",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_prob",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_product_prob",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_pair",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+        "details": [
+          "Int.toNat",
+          "Int.toNat at HMod.hMod"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_bound",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Complex"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_atoms",
+        "details": [
+          "intervalIntegral"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.height",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Int"
+        ],
+        "kind": "modulo_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.height",
+        "details": [
+          "Int.toNat",
+          "Int.toNat at HMod.hMod"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf",
+        "details": [
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece",
+        "details": [
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.left_density",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.longestReturn",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf",
+        "details": [
+          "Real.toNNReal"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase.eq_1",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.step",
+        "details": [
+          "HSub.hSub at Fin"
+        ],
+        "kind": "truncating_sub"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax",
+        "details": [
+          "iInf",
+          "iSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_extension": "True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_prob": "∃ (j : ℕ), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_product_prob": "True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution": "∃ (b : NNReal), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.center_limit": "∃ (a : ℕ → NNReal) (b : ℕ → NNReal) (_ : Filter.Tendsto a Filter.atTop Filter.atTop), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_pair": "∃ (c : NNReal) (_ : 0 < c), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.circle_prob": "True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.color_sum": "∃ (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.complete_realization": "∃ (z : ↑ClosedDiskPhaseDiagramRandomThreeColorCyclic.Disk), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient": "∃ (n : ℕ) (_ : NeZero n) (_ : 3 ≤ n) (x : Fin n → Fin 3), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_bound": "∃ (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_identifiability": "True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_atoms": "∃ (a : NNReal) (b : NNReal), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.iid_prob": "∃ (n : ℕ) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution": "True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_winding_iff": "∃ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece_measurable": "True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.left_density": "∃ (a : NNReal) (b : NNReal), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.mixture_prob": "∃ (a : NNReal) (b : NNReal), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.positions_prob": "∃ (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.rotation_invariance": "∃ (n : ℕ) (_ : 3 ≤ n) (p : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (q : ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (r : Fin 3) (_ : ∀ (a : Fin 3), ↑q a = ↑p (a + r)), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_free_iff": "∃ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (a : NNReal) (_ : 0 < a), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_limits": "∃ (a : NNReal), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax_measurable": "∃ (k : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Counts), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.subsequence_classification": "∃ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple) (ν : ClosedDiskPhaseDiagramRandomThreeColorCyclic.Law) (f : ℕ → ℕ) (_ : StrictMono f), True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.three_color_cyclic_ca_closed_disk_classification": "True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order": "True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_dirac_prob": "True",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_winding_iff": "∃ (p : ℕ → ClosedDiskPhaseDiagramRandomThreeColorCyclic.ColorProbTriple), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_extension": "d821fa1a92b034b7ba0f806211167dd7c9e690751db88327b5dfc1cd40602f34",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_prob": "5f069dacdd449d0bbee6890c03a64ef4b3c3bd1dbe58ca17bbc637ef22151edd",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_product_prob": "6816379f7cab2689df199ca6db5402ec308db4ac636fd2b0437097d1b7938e35",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution": "e53918f451d5472ebad7d11b8d848620b950b0743efb302a5d0a182785376220",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.center_limit": "76274010372a614fed5a8eec7f38c85326d329569b1606a025bb9929c6f394c8",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_pair": "92cae02972ea4a83afd070da802fd4f7cf84d0d721a65e7f32636a3eae209808",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.circle_prob": "615c18596ca2f325d674bc8359b84e1ccfe4cb1d788e6cb985a031e8f6e07dfb",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.color_sum": "a75fd6ef1f0a29861f38aa82063b823de85c5ff7caabda5e5779a627686c2f5d",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.complete_realization": "6e23db2192626417c5a20f90d05334b4c98227967a85b32f80b9dc2845458638",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient": "a60759fc323960830869b6b0542aa4925c3fbea4502c099cff3744b747af82c1",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_bound": "0efb0f55b7b2beaf3c54eb83f771140950ce708326d69f7d88062615ffc36171",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_identifiability": "694d7e857baabf96f221704f9e2bc9f8816cfafe456c46701bbe7f08ac971cf8",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_atoms": "f99763429e10bc11717c8b4fe8aba737cdde8d94313c441e3a728eaa71600d4b",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.iid_prob": "2d9fa69689c4da27f06328bd8ee37913f510e8b8c874ba236ed2d8ac7335e3fa",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution": "1437c29acd7b46b3d6651068afaa3967cf6fa64d415847e0efa5a1e05f920cf9",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_winding_iff": "9a58e346cc1547d60a4d5850e7d608765ae40470a070cc3cd70641420703364b",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece_measurable": "f8620d280fe8254311d1a495d40d3cc92a9475addfc1604695fc094569f23320",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.left_density": "168ec47f9486ad9ff7c7408165fa36d29c58acdcc64f9347395060dab6880b5f",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.mixture_prob": "d1ff31a16389cf75a52b506b83908c41d5ebda2a0aec973078d4fde891900da6",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.positions_prob": "1089741089b77c03e434474467b36421bc9f0c1642209f51756ec13dd996f17f",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.rotation_invariance": "b72c2ffc621a590d64be46c45d422e81520491547bbdb009d115024e9554855a",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_free_iff": "b210485fc6dcda47c17b8a36cb86d3aadfc40e143e33f2171af12b55b744c5a8",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_limits": "48c567d281f58bbf6a413789c45fb13c2e3501b6fd6030707e6eef0382b86d03",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax_measurable": "41bea77ef745e3c5d568e73fddb024cac5a047a39b85b150f624a4453cfefc66",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.subsequence_classification": "f047675ee1673feeff8251d38e00285c5f3818a2f008db090e94c5fb5870841a",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.three_color_cyclic_ca_closed_disk_classification": "53c78a3813a2d3947ab05628d3aa597f7312d7ac25a2a863d3fabb8214c09aa2",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order": "ebc0028fdbc52163787db4884609b72422b2fbb4deb65150b2b9eb2967980dee",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_dirac_prob": "ac63461b7ae4b4dfbd8b73dee890d5769b2e751207478fb7134123504292785d",
+      "ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_winding_iff": "248d8df9ba2d88dc30dbbd6c9ac2fd9d56158f9711fbd18fca317743f878c7b1"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "ClosedDiskPhaseDiagramRandomThreeColorCyclic"
+}

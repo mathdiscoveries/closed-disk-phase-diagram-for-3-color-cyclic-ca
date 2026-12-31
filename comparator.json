@@ -1,0 +1,29 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.rotation_invariance",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.three_color_cyclic_ca_closed_disk_classification",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_identifiability",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_limits",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.center_limit",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.complete_realization",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.subsequence_classification",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_winding_iff",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_free_iff",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_winding_iff",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_pair",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_extension",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_atoms",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.left_density",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution",
+    "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

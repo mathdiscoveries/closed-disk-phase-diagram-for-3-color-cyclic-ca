@@ -1,0 +1,1768 @@
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.block_before' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.block_fits' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.block_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.block_length' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.block_rise' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.card_bridges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.catalan_convolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.catalan_extra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.catalan_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.catalan_prob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.catalan_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.catalan_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.central_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.central_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.central_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.central_wallis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.central_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.coeff_beta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.coeff_next' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.coeff_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.coeff_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.coeff_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.delete_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.density_shape' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.encode_cons' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.encode_inj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.encode_rise' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.factor_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.factor_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.factor_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.first_below' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.forest_average' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.fresh_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.grid_beta' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.grid_fatou' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.half_mesh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.high_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.high_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.inspect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.length_perm' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.length_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.mem_bridges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.mem_forests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.nest_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.nested_left' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.nested_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.nested_weak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.next_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.odd_mesh' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.odd_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.odd_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.offset_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.pool_mono' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.pool_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.pool_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.reads_end' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.reads_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.reads_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.residue_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.rise_append' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.rise_map' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.root_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.root_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.root_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.rotate_get' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.rotate_injective' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.rotate_reads' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.scale_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.screen_cons' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.screen_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.screen_perm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.screen_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.selection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.shape_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.shape_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.strict_block' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.success_eventual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.success_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.success_meas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.success_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.success_update' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.sum_forests' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.sum_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.total_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.total_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.total_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.total_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.total_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.total_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.total_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Ladder.total_value' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.adjacent_run' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.after_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.arc_self' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.arc_self_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.ascent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.at_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.available_pool' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.balance_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.balance_single_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.base_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.base_flat_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.besselOne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.besselOne_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.besselRatio_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.besselRatio_endpoint_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.bessel_extension_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.beta_prob_nonvacuous' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.blocked_position' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.boundary_distribution_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.bridge_rejection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.center_limit_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.central_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.central_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.chiral_pair_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.circuit_forward' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.circuit_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.clock_after' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.clock_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.closing' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.code_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.code_flat_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.coeff_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.coeff_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.coefficient_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.coefficient_empty_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.color_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.color_space_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.color_sum_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.complete_realization_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.conditionalLaw_single_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.conditionalLaw_single_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.count_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.count_impossible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.count_space' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.count_space_ne' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.crowded_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.delta_backward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.delta_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.deterministic_transient_nonvacuous' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.diskInvariant_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.diskInvariant_red_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.diskLaw_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.diskLaw_center_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.disk_bound_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.disk_identifiability_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.disk_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.disk_space_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.double_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.drift_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.drift_red_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.edge_wrap' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.edge_wrap_ne' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.empty_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.empty_code' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.empty_forest' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.empty_ne' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.empty_pool' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.empty_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.empty_run' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.empty_too_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.empty_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.end_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.factor_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.factor_unit_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.finite_atoms_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.firstReturn_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.firstReturn_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.first_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.first_empty' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.first_empty_ne' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.five_reverse' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.five_start' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.flip_middle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.flip_moves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.fluctuation_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.fluctuation_constant_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.forbidden_end' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.forced_down' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.forced_up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.frame_one' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.frame_zero' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.free_position' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.full_prefix' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.grid_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.grid_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.height_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.height_flat_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.iidColors_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.iidColors_flat_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.iid_prob_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.include_step' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.include_step_ne' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.increment_down' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.increment_up' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.infinite_distribution_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.infinite_winding_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.intensity_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.intensity_red_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.jump_minus' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.jump_plus' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.label_spike' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.label_spike_ne' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.lambdaOf_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.lambdaOf_red_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.largestPiece_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.largestPiece_full_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.lawLInfty_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.lawLInfty_total_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.lawScaledTransient_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.lawScaledTransient_flat_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.lawStepSpike_total' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.lawStepSpike_total_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.law_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.law_space_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.left_density_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.level_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.level_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.limitSpace_inhabited' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.limitSpace_not_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.longestReturn_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.longestReturn_flat_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.loop_length' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.loop_positive' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.lower_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.lower_wrong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.mark_space' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.mark_space_ne' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.marked_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.marked_spike' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.minCount_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.minCount_red_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.mixture_prob_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.muOf_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.muOf_red_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.next_cell' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.no_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.no_down_end' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.no_marks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.no_marks_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.no_rise' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.no_sample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.no_sample_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.observe_first' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.observe_first_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.offset_high' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.offset_low' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.one_rise' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.opening' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.oriented_changed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.oriented_reflect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.pair_event_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.pair_event_wrong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.pair_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.pair_wrong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.pattern_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.pattern_up' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.phase_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.phase_red_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.pool_ne' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.pool_nonempty' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.positions_prob_nonvacuous' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.positive_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.preset_spike' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.preset_spike_ne' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.quad_first' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.quad_second' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.rank_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.rank_empty_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.read_spike' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.read_spike_ne' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.reading_site' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.reading_site_ne' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.reads_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.reads_nil' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.realizingWeights_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.realizingWeights_center_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.recordGaps_flat' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.recordGaps_flat_ne' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.records_decline' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.records_flat' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.red_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.red_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.rotated' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.rotated_ne' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.rotation_invariance_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.run_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.run_unit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.scale_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.scale_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.scaled_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.scaled_flat_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.screen_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.screen_none' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.short_block' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.short_nonempty' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.sign_reverse' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.sign_reverse_ne' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.signed_end' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.singleton_peak' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.singleton_peak_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.some_active' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.spike_free_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.spike_limits_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.spike_red' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.spike_red_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.spike_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.spike_word' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.stepSpikeMax_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.stepSpikeMax_measurable_nonvacuous' does not depend on any axioms
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.stepSpikeMax_single_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.step_wave' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.step_wave_moves' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.subsequence_classification_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.swap_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.swap_flat_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.tau_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.tau_flat_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.three_color_cyclic_ca_closed_disk_classification_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.tilt_first' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.tilt_nonzero' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.time_space' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.time_space_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.total_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.total_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.trial_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.trial_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.turn_at_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.turn_at_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.two_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.unmarked_site' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.unmarked_two' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.vacant_cut' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.variance_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.variance_constant_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.variation_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.variation_empty_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.walk_begin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.walk_later' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.wave_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.wave_zero_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.weight_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.weight_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.weight_wrong' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.winding_negative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.winding_nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.window_center' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.window_other' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.zero_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.zero_too_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.zero_winding_iff_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.active_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.active_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.active_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.active_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.active_survival' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.active_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.active_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.align_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.aligned_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.all_int_of_step' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.all_positive_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.arc_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.arc_compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.arc_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.arc_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.arcsine_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.arcsine_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.arcsine_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.arcsine_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.around' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.atom_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.attained_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.average_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.avoid_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.avoid_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.balance_compose' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.base_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.base_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.base_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.base_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.base_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.before_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.before_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_extension' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_le_squares' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_product_deriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_ratio_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_pow_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_product_prob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.biased_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.biased_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.biased_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.biased_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.binary_edge' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.binary_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.binary_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.binary_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.binomial_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.block_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.block_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_realize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bounded_count_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.break_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bridge_combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bridge_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bridge_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bridge_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bridge_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.bridge_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cdf_at_nonatom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cell_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cell_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cell_box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cell_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cells_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.center_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.center_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.center_necessary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.center_no_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.center_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.centered_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_coordinates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.circle_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.circuit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.circuit_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.clear_eventually' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.clear_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.clear_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.climb' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.clock_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.clock_cast' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.clock_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.clock_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.clock_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.clock_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.clock_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.close_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.close_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.code_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.code_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.code_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.code_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.code_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.color_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.color_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.color_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.complete_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.conditionalLaw_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.conditional_coverage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.conditional_one_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.conditional_row' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.constant_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.countMass_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.count_deviation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.count_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.count_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.count_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.count_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.coverage_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.covered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cutOrders_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cut_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cut_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cut_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.cyclic_block_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.delta_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.dense_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.dense_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.density_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.descent_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.diagonal_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.diagonal_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.diagonal_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_identifiability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.dominant_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.down_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.drift_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.edge_back' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.edge_cast' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.eligible_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.embedded_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.embedded_height' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.embedded_winding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.empty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.empty_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.empty_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.endpoint_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.equal_slope' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.erase_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.exponential_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.extract_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.extract_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.far_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fin_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fine_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_cdf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_median' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_ne_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_no_other_atoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_parameters' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.first_uniform_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.five_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.five_disjoint' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fixed_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fixed_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fixed_density_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fixed_one_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.flip_circuit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.flip_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.flip_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.flip_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.flip_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fluctuation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fluctuation_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.forced_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.forward_bounds' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.forward_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.forward_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fragment_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fragment_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fragment_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fragment_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fragment_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fragment_tail_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fragment_tail_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fragment_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.fragments_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.frame_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.full_turn_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.full_turn_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.future_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.gap_bound' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.gap_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.gap_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.gap_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.gap_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.glue_height' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.grid_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.grid_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.height_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.height_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.height_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.height_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.high_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.high_no_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.iid_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.iid_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.iid_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.iid_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_winding_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.injective_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.integer_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.integral_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.integrate_expansion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity_nonnegative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.intensity_of_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.interior_nonpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.isolated_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.joint_spike_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.jump_edge' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.jump_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.jump_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.label_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.label_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambda_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.large_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.last_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.last_precludes_full' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.law_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.law_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.le_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.least_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.left_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.length_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.length_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.length_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.length_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.level_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.level_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.level_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.lindeberg_cutoff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.long_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.low_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.low_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.low_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.lower_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mark_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mark_arc_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mark_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mark_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mark_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mark_open_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mark_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mark_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.marked_count_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.marked_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.marked_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.martingale_increment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.max_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.max_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mesh_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.min_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.minimum_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.minimum_sufficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.minimum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.miss_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.miss_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mixed_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mixture_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mixture_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.mixture_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.near_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.near_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.near_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.near_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.near_zero_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.negative_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.next_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.no_arc_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.no_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.nonzero_forward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.nonzero_of_atom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.nonzero_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.observed_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.observed_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.off_diagonal_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.offset_bounds' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.omit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.one_atom_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.one_atom_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.one_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.one_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.only_spike' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.ordered_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.orders_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.orders_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.orders_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.orders_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.oriented_repeat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pack_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.paint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.paint_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.paint_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.paint_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.paint_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.paint_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.paint_multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.paint_open_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pairEvent_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pair_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pair_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pair_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pair_probability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pair_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.past_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pattern_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pattern_equal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pattern_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pattern_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.peak_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase_components' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.piece_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pivot_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pivot_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pivot_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pivot_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.pivot_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.placement_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.placement_counts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.placement_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.placement_multiplicity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.placement_ranges' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.placement_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.placement_weight_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.poisson_escapes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.poisson_exponential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.poisson_fatou' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.poisson_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.poisson_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.polar_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.polar_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.polar_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.polar_subseq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.polynomial_integrals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.positions_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.positive_crossing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.positive_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.prefix_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.prefix_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.prefix_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.prefix_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.prob_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.punctured_continuity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.quad_inj' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.quiet_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.quiet_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.quiet_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.quiet_rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.quiet_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.quiet_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.rank_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.rank_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.rank_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.ranks_preserved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.rare_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.rare_weight_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.rate_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.raw_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.read_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.read_polar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.read_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.realize_coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.recode_iid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.reflected_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.remaining_starts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.remove_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.remove_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.remove_spike' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.reopen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.reorder_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.repeat_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.resample_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.residue_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.residue_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.residue_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.residue_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.return_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.reverse_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.ring_correction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.rotate_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.rotate_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.rotation_invariance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.row_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.run_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.run_exists' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.run_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.run_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.run_separate' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.run_unique' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.sample_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.sample_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.sample_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.sample_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.sampled_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.separated_cells' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.shift_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.shift_record' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.shift_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.shift_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.sign_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.signed_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.signed_diagonal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.signed_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.signed_range' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.signed_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.signed_sign' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.signed_stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.signed_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.signs_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.single_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.site_cast' depends on axioms: [propext, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.sole_long_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spacing_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spacing_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_free_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_free_order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_free_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_free_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_open_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_path_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_zero_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.spiked_ne_origin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.square_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax_single' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.stick_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.stick_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.stop_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.subsequence_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.summit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.support_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.survival_decomp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.survival_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.survival_measurable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.survival_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.survival_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.survival_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.swap_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.swap_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.swap_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.swap_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.swap_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.swap_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.switch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.switch_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.third_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.three_color_cyclic_ca_closed_disk_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.tilt_period' depends on axioms: [propext]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.tilt_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_moments_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.total_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_finite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_homeomorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_infinite' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_positive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_realize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.transfer_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.translate_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.trial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.trial_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.triple_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.triple_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.turn_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.turn_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.turn_diverges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.turn_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.turn_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.turn_law_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.turn_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.turn_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.uniform_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.uniform_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.uniform_locations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.uniform_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.upper_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.valley' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.valley_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.valley_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.variance_moments' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.variation_at_time' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.variation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.variation_concentration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.variation_deviation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.variation_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.varying_rare_count_liminf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.varying_rare_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.varying_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.void_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.void_lower_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.void_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.volume_injective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.walk_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.walk_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.wave_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.wave_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.wave_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.wave_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.weights_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.whole_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding_orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.winding_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.window_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.window_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.window_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.window_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.window_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.windows_separate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.word_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.word_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.word_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.word_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_atom_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_conditional_mass' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_dirac_prob' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_winding_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

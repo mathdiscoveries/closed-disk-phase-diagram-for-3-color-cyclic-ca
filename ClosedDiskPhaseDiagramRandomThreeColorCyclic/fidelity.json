@@ -1,0 +1,586 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "01c096e834ead97c6e8df22fcd4ddd5b578f627193a64367332b615ca99c7ec2",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 922,
+    "compared_theorems": 17,
+    "supporting": 905,
+    "note": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/Verify.lean runs #print axioms on 922 declarations: the 17 library theorems that prove the statements compared in Challenge.lean and 905 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "Color an n-site ring independently with three colors of varying probabilities; each step advances a site mod 3 if a neighbor holds the next color, and tau counts steps until periodicity. With no density restrictions, we prove that all scaling limits of 2*tau/n form a space homeomorphic to the closed unit disk: a two-parameter Poisson step-and-spike family around a central Beta(1/2, j/2) stick-breaking law, governed by a single complex disk invariant.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.three_color_cyclic_ca_closed_disk_classification",
+      "lean_statement_sha256": "53c78a3813a2d3947ab05628d3aa597f7312d7ac25a2a863d3fabb8214c09aa2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves existence of a homeomorphism L : Disk ≃ₜ LimitSpace sending 0 to lawLInfty and z ≠ 0 to lawStepSpike (lambdaOf z) (muOf z), together with the unconditional full-sequence convergence equivalence lawScaledTransient n (p n) → ν ↔ ∃ z, diskInvariant n (p n) → z ∧ ν = L z. Indexing by ℕ agrees with n ≥ 3 along atTop, and scaled matches 2 * tau / n for all n ≥ 3 by deterministic_transient."
+    },
+    {
+      "id": "C2",
+      "is_main": true,
+      "informal_statement": "For rings of size at least three, cyclic relabeling of the probability triple preserves the disk invariant.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.rotation_invariance",
+      "lean_statement_sha256": "b72c2ffc621a590d64be46c45d422e81520491547bbdb009d115024e9554855a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves for every n ≥ 3, all color probability triples p, q, and every cyclic shift r : Fin 3 that (∀ a, q a = p (a + r)) implies diskInvariant n q = diskInvariant n p.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.rotation_invariance_nonvacuous"
+    },
+    {
+      "id": "C3",
+      "is_main": true,
+      "informal_statement": "On any ring of size at least three the transient equals the integer part of half the largest weak-record gap and of half the longest down-step return, with zero for no down-steps.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+      "lean_statement_sha256": "a60759fc323960830869b6b0542aa4925c3fbea4502c099cff3744b747af82c1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: for every n ≥ 3 and configuration x : Fin n → Fin 3, proves nonemptiness and n-periodicity of records h, attainment and bound firstReturn h i ≤ n at every down-step (h (i+1) = h i - 1, equivalent to edge (oriented x) (i mod n) = -1), attainment of tau x, sSup (recordGaps h), and longestReturn h (with 0 inserted for the empty-down-step convention), tau x = sSup (recordGaps h) / 2 = longestReturn h / 2, 2 * tau x ≤ n, and exactness of scaled x = 2 * tau x / n.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.deterministic_transient_nonvacuous"
+    },
+    {
+      "id": "C4",
+      "is_main": true,
+      "informal_statement": "The specified disk map is a homeomorphism onto its image. Finite nonnegative rate pairs give distinct step-and-spike laws for distinct pairs and none gives the central law.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_identifiability",
+      "lean_statement_sha256": "694d7e857baabf96f221704f9e2bc9f8816cfafe456c46701bbe7f08ac971cf8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves existence of a homeomorphism Disk ≃ₜ Set.range diskLaw extending diskLaw, global injectivity lawStepSpike a b = lawStepSpike c d ↔ (a, b) = (c, d) on [0, ∞)², and lawStepSpike a b ≠ lawLInfty for all a, b : ℝ≥0."
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "At each fixed finite nonnegative winding rate the step-and-spike law tends weakly to the spike-free law as the spike rate decreases to zero or tends to infinity.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_limits",
+      "lean_statement_sha256": "48c567d281f58bbf6a413789c45fb13c2e3501b6fd6030707e6eef0382b86d03",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves for every fixed a : ℝ≥0 that lawStepSpike a converges weakly to lawStepSpike a 0 both along 𝓝[>] 0 (μ ↓ 0) and along atTop (μ → ∞)."
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "As winding rates diverge, arbitrary nonnegative spike rates give weak convergence of the step-and-spike laws to the central stick law.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.center_limit",
+      "lean_statement_sha256": "76274010372a614fed5a8eec7f38c85326d329569b1606a025bb9929c6f394c8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves for arbitrary sequences a, b : ℕ → ℝ≥0 that a k → ∞ implies lawStepSpike (a k) (b k) → lawLInfty weakly, with no restriction on b.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.center_limit_nonvacuous"
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "Each disk point is realized by the indicated i.i.d. probability triples at every size with convergence of the coordinate and of the scaled transient law as size diverges.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.complete_realization",
+      "lean_statement_sha256": "6e23db2192626417c5a20f90d05334b4c98227967a85b32f80b9dc2845458638",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: for every z : Disk, constructs a sequence p : ℕ → ColorProbTriple agreeing pointwise with the explicit piecewise formula realizingWeights z n, proves diskInvariant n (p n) → z, and proves lawScaledTransient n (p n) → diskLaw z weakly.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.complete_realization_nonvacuous"
+    },
+    {
+      "id": "C8",
+      "is_main": true,
+      "informal_statement": "The disk criterion for weak convergence of the scaled i.i.d. transient holds along every strictly increasing sequence of ring sizes, with arbitrary probabilities at each size.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.subsequence_classification",
+      "lean_statement_sha256": "f047675ee1673feeff8251d38e00285c5f3818a2f008db090e94c5fb5870841a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves for every sequence p : ℕ → ColorProbTriple, every probability measure ν on [0, 1], and every strictly increasing subsequence f : ℕ → ℕ that lawScaledTransient (f k) (p (f k)) → ν weakly iff ∃ z : Disk with diskInvariant (f k) (p (f k)) → z and ν = diskLaw z, covering both full sequences (f = id, also in C1) and all subsequential weak limits.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.subsequence_classification_nonvacuous"
+    },
+    {
+      "id": "C9",
+      "is_main": true,
+      "informal_statement": "For i.i.d. colors with arbitrary varying probabilities, the scaled transient converges to the central law in distribution exactly when intensity diverges.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_winding_iff",
+      "lean_statement_sha256": "9a58e346cc1547d60a4d5850e7d608765ae40470a070cc3cd70641420703364b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves for every sequence p : ℕ → ColorProbTriple that lawScaledTransient n (p n) → lawLInfty weakly iff intensity n (p n) → ∞.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.infinite_winding_iff_nonvacuous"
+    },
+    {
+      "id": "C10",
+      "is_main": true,
+      "informal_statement": "For i.i.d. colors with arbitrary varying probabilities and a positive finite rate, weak convergence of the scaled transient to its spike-free law is equivalent to intensity tending to that rate and divergence of the minimum expected color count.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike_free_iff",
+      "lean_statement_sha256": "b210485fc6dcda47c17b8a36cb86d3aadfc40e143e33f2171af12b55b744c5a8",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves for every sequence p : ℕ → ColorProbTriple and every strictly positive a : ℝ≥0 that lawScaledTransient n (p n) → lawStepSpike a 0 weakly iff intensity n (p n) → a and minCount n (p n) → ∞.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.spike_free_iff_nonvacuous"
+    },
+    {
+      "id": "C11",
+      "is_main": true,
+      "informal_statement": "For i.i.d. colors with arbitrary varying probabilities, weak convergence of the scaled transient to the point mass at zero is equivalent to vanishing intensity and phase tending to one. Given vanishing intensity, divergence of the minimum expected color count suffices.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_winding_iff",
+      "lean_statement_sha256": "248d8df9ba2d88dc30dbbd6c9ac2fd9d56158f9711fbd18fca317743f878c7b1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves lawStepSpike 0 0 = δ_0, the equivalence lawScaledTransient n (p n) → δ_0 ↔ intensity n (p n) → 0 ∧ phase n (p n) → 1 (where phase = exp(2πi θ_n) → 1 is equivalent to θ_n → 0 mod 1), and sufficiency of intensity n (p n) → 0 together with minCount n (p n) → ∞.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.zero_winding_iff_nonvacuous"
+    },
+    {
+      "id": "C12",
+      "is_main": true,
+      "informal_statement": "For c positive and sizes n at least three and at least c, i.i.d. colorings with probability c/n on color one or two and the rest on zero have zero intensity and zero minimum expected count but distinct limiting scaled transient laws.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_pair",
+      "lean_statement_sha256": "92cae02972ea4a83afd070da802fd4f7cf84d0d721a65e7f32636a3eae209808",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: for every c > 0, exhibits sequences p, q : ℕ → ColorProbTriple equal to ![1 - c/n, 0, c/n] and ![1 - c/n, c/n, 0] for all n ≥ max 3 ⌈c⌉₊, with intensity = 0 and minCount = 0 for both, converging weakly to δ_0 and lawStepSpike 0 c respectively, with lawStepSpike 0 c ≠ δ_0.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.chiral_pair_nonvacuous"
+    },
+    {
+      "id": "C13",
+      "is_main": true,
+      "informal_statement": "The Bessel series converges at every real argument. The quotient extends continuously over the unit interval with value a at one for every nonnegative parameter a.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_extension",
+      "lean_statement_sha256": "d821fa1a92b034b7ba0f806211167dd7c9e690751db88327b5dfc1cd40602f34",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves HasSum for the modified Bessel power series ∑_{k=0}^∞ (w/2)^(2k+1)/(k!(k+1)!) with sum besselOne w for all w : ℝ (ruling out non-summable tsum defaults), and ContinuousOn (besselRatio a) (Set.Icc 0 1) with besselRatio a 1 = a for every a : ℝ≥0."
+    },
+    {
+      "id": "C14",
+      "is_main": true,
+      "informal_statement": "For finite nonnegative rates the step-and-spike law has the specified endpoint masses, positive at zero and positive at one exactly for positive spike rate, with no other atoms and a continuous distribution function on the open unit interval.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_atoms",
+      "lean_statement_sha256": "f99763429e10bc11717c8b4fe8aba737cdde8d94313c441e3a728eaa71600d4b",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: for every a, b : ℝ≥0, proves zero atom mass at every x ∈ ℝ \\ {0, 1}, continuity of the CDF on (0, 1), exact positive atom mass exp(-b)(2 exp(-a) - exp(-2a)) at 0, exact integral formula for the atom mass at 1 using besselRatio, and strict positivity at 1 iff b > 0."
+    },
+    {
+      "id": "C15",
+      "is_main": true,
+      "informal_statement": "For all finite nonnegative rates the mass strictly between one minus epsilon and one divided by epsilon tends to the stated Bessel expression as epsilon decreases to zero.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.left_density",
+      "lean_statement_sha256": "168ec47f9486ad9ff7c7408165fa36d29c58acdcc64f9347395060dab6880b5f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: for every a, b : ℝ≥0, proves that P.real {t | 1 - ε < t < 1} / ε converges along 𝓝[>] 0 to a * exp(-2a) * besselOne (2a) + (2a + b) * P.real {1}."
+    },
+    {
+      "id": "C16",
+      "is_main": true,
+      "informal_statement": "At winding rate zero and any finite nonnegative spike rate the circle coverage formula holds on the open unit interval with the given upper tail from one half up to but excluding one.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution",
+      "lean_statement_sha256": "e53918f451d5472ebad7d11b8d848620b950b0743efb302a5d0a182785376220",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: for every b : ℝ≥0, proves the Poisson-mixed Whitworth-Stevens CDF formula on (0, 1) using Finset.Ico 1 ⌈1/x⌉₊ (which matches 1 ≤ j < 1/x identically by Nat.lt_ceil, with non-truncating j - 1 since j ≥ 1) and the upper tail b * exp(-b x) on [1/2, 1)."
+    },
+    {
+      "id": "C17",
+      "is_main": true,
+      "informal_statement": "The largest fragment of the independent Beta(1/2, j/2) stick construction starting at j equal to one has an atomless law with full probability on the open unit interval, continuous distribution function and the stated upper tail on the closed interval from one half to one.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution",
+      "lean_statement_sha256": "1437c29acd7b46b3d6651068afaa3967cf6fa64d415847e0efa5a1e05f920cf9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves lawLInfty assigns probability 1 to (0, 1), has zero atom mass at every x : ℝ, has a continuous CDF on ℝ, and satisfies P.real {t | x < t} = (2/π) √((1 - x)/x) for every x ∈ [1/2, 1]."
+    },
+    {
+      "id": "C18",
+      "is_main": false,
+      "informal_statement": "Over the real numbers, $0 \\le 1$.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.time_order",
+      "lean_statement_sha256": "ebc0028fdbc52163787db4884609b72422b2fbb4deb65150b2b9eb2967980dee",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves (0 : ℝ) ≤ 1 used by Set.projIcc for TimePoint = Set.Icc 0 1."
+    },
+    {
+      "id": "C19",
+      "is_main": false,
+      "informal_statement": "For every probability triple $p$, the three masses $\\operatorname{ENNReal.ofReal}(p_i)$ sum to one in the extended nonnegative reals.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.color_sum",
+      "lean_statement_sha256": "a75fd6ef1f0a29861f38aa82063b823de85c5ff7caabda5e5779a627686c2f5d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves ∑ i : Fin 3, ENNReal.ofReal (p.val i) = 1 for every ColorProbTriple p.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.color_sum_nonvacuous"
+    },
+    {
+      "id": "C20",
+      "is_main": false,
+      "informal_statement": "For every natural number $n$ and every probability triple $p$, the product of $n$ copies of the discrete color measure with masses $p_0,p_1,p_2$ is a probability measure on the colorings of $n$ sites.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.iid_prob",
+      "lean_statement_sha256": "2d9fa69689c4da27f06328bd8ee37913f510e8b8c874ba236ed2d8ac7335e3fa",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves the product of n copies of the Fin 3 color PMF induced by p is a probability measure on Fin n → Fin 3.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.iid_prob_nonvacuous"
+    },
+    {
+      "id": "C21",
+      "is_main": false,
+      "informal_statement": "The Dirac measure at zero on $[0,1]$ is a probability measure.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.zero_dirac_prob",
+      "lean_statement_sha256": "ac63461b7ae4b4dfbd8b73dee890d5769b2e751207478fb7134123504292785d",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves Measure.dirac (0 : TimePoint) is a probability measure."
+    },
+    {
+      "id": "C22",
+      "is_main": false,
+      "informal_statement": "For every natural number $n$ and every probability triple $p$, the complex number $\\operatorname{phase}(n,p)/(1+\\operatorname{intensity}(n,p))$ lies in the closed unit disk.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_bound",
+      "lean_statement_sha256": "0efb0f55b7b2beaf3c54eb83f771140950ce708326d69f7d88062615ffc36171",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves phase n p / (1 + intensity n p) ∈ Metric.closedBall (0 : ℂ) 1 for every n : ℕ and p : ColorProbTriple.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.disk_bound_nonvacuous"
+    },
+    {
+      "id": "C23",
+      "is_main": false,
+      "informal_statement": "Lebesgue measure on the real line restricted to $[0,1)$ is a probability measure.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.circle_prob",
+      "lean_statement_sha256": "615c18596ca2f325d674bc8359b84e1ccfe4cb1d788e6cb985a031e8f6e07dfb",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves Lebesgue measure restricted to [0, 1) is a probability measure."
+    },
+    {
+      "id": "C24",
+      "is_main": false,
+      "informal_statement": "For every triple $k$ of natural counts, the product of copies of Lebesgue measure restricted to $[0,1)$ indexed by the marks in $\\operatorname{Mark}(k)$ is a probability measure, including when there are no marks.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.positions_prob",
+      "lean_statement_sha256": "1089741089b77c03e434474467b36421bc9f0c1642209f51756ec13dd996f17f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves the finite product of volume.restrict (Set.Ico 0 1) indexed by Mark k is a probability measure for every count triple k (including k = (0, 0, 0)).",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.positions_prob_nonvacuous"
+    },
+    {
+      "id": "C25",
+      "is_main": false,
+      "informal_statement": "For all finite nonnegative real rates $a,b$, mixing $\\operatorname{conditionalLaw}(k)$ over three independent Poisson counts $k$ with respective means $a,a,b$ gives a probability measure on $[0,1]$.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.mixture_prob",
+      "lean_statement_sha256": "d1ff31a16389cf75a52b506b83908c41d5ebda2a0aec973078d4fde891900da6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves binding conditionalLaw against poissonMeasure a × poissonMeasure a × poissonMeasure b yields a probability measure on TimePoint for all a, b : ℝ≥0."
+    },
+    {
+      "id": "C26",
+      "is_main": false,
+      "informal_statement": "For each integer $j \\ge 0$, the beta measure on the real line with parameters $1/2$ and $(j+1)/2$ is a probability measure.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_prob",
+      "lean_statement_sha256": "5f069dacdd449d0bbee6890c03a64ef4b3c3bd1dbe58ca17bbc637ef22151edd",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves ProbabilityTheory.betaMeasure (1/2) ((j + 1)/2) is a probability measure for every j : ℕ."
+    },
+    {
+      "id": "C27",
+      "is_main": false,
+      "informal_statement": "The countable product of the beta measures with parameters $1/2$ and $(j+1)/2$, indexed by integers $j \\ge 0$, is a probability measure on real sequences.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_product_prob",
+      "lean_statement_sha256": "6816379f7cab2689df199ca6db5402ec308db4ac636fd2b0437097d1b7938e35",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves Measure.infinitePi of the Beta(1/2, (j + 1)/2) factors over j : ℕ is a probability measure."
+    },
+    {
+      "id": "C28",
+      "is_main": false,
+      "informal_statement": "For every triple $k$ of natural counts, $\\operatorname{stepSpikeMax}(k)$ is measurable from the space of real coordinates indexed by $\\operatorname{Mark}(k)$ with its product Borel sigma algebra to $[0,1]$ with its Borel sigma algebra.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax_measurable",
+      "lean_statement_sha256": "41bea77ef745e3c5d568e73fddb024cac5a047a39b85b150f624a4453cfefc66",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "justification": "Exact match: proves stepSpikeMax k is measurable from Mark k → ℝ (product Borel σ-algebra) to TimePoint (subspace Borel σ-algebra) for every count triple k.",
+      "nonvacuous_witness": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.Sanity.stepSpikeMax_measurable_nonvacuous"
+    },
+    {
+      "id": "C29",
+      "is_main": false,
+      "informal_statement": "The function $\\operatorname{largestPiece}$ is measurable from the space of real sequences with its product Borel sigma algebra to $[0,1]$ with its Borel sigma algebra.",
+      "lean_theorem": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece_measurable",
+      "lean_statement_sha256": "f8620d280fe8254311d1a495d40d3cc92a9475addfc1604695fc094569f23320",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "Exact match: proves largestPiece is measurable from ℕ → ℝ (product Borel σ-algebra) to TimePoint (subspace Borel σ-algebra)."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne",
+      "kind": "division_operator",
+      "justification": "Divisors in the power series are 2 and k! * (k + 1)!, which are strictly positive for all k : ℕ."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselOne",
+      "kind": "junk_value_api",
+      "justification": "bessel_extension proves HasSum for the series at every w : ℝ, ruling out the non-summable tsum default 0."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio",
+      "kind": "division_operator",
+      "justification": "The endpoint x = 1 is handled by the explicit branch returning a; on [0, 1) (the integration domain in finite_atoms), 1 - x > 0 so √(1 - x) > 0, and bessel_extension proves continuity on [0, 1]."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.besselRatio",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt (1 - x) is evaluated only for x ∈ [0, 1) inside the non-endpoint branch, where 1 - x > 0, and bessel_extension certifies continuity across [0, 1]."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.bessel_extension",
+      "kind": "division_operator",
+      "justification": "Divisors are 2 and k! * (k + 1)!, which are strictly positive for all k : ℕ."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_prob",
+      "kind": "division_operator",
+      "justification": "Divisor is the nonzero constant 2 in ℝ."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.beta_product_prob",
+      "kind": "division_operator",
+      "justification": "Divisor is the nonzero constant 2 in ℝ."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution",
+      "kind": "division_operator",
+      "justification": "Divisors are x > 0 (since x ∈ Set.Ioo 0 1), j.factorial ≥ 1, and the constant 2."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.boundary_distribution",
+      "kind": "nat_truncating_sub",
+      "justification": "Natural subtraction j - 1 occurs only over j ∈ Finset.Ico 1 ⌈1/x⌉₊, where j ≥ 1 so subtraction never truncates."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_pair",
+      "kind": "division_operator",
+      "justification": "Division (c : ℝ) / n is guarded by max 3 ⌈(c : ℝ)⌉₊ ≤ n, so n ≥ 3 > 0."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.chiral_pair",
+      "kind": "nat_truncating_sub",
+      "justification": "Static scanner match on 1 - (c : ℝ) / n, which is subtraction in ℝ rather than truncating natural subtraction."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+      "kind": "division_operator",
+      "justification": "Natural division / 2 intentionally expresses floor division ⌊· / 2⌋ matching Theorem 1, and real division by n is guarded by 3 ≤ n."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+      "kind": "junk_value_api",
+      "justification": "The theorem explicitly proves IsGreatest (recordGaps h) (sSup (recordGaps h)), certifying that sSup is attained and non-junk."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+      "kind": "modulo_operator",
+      "justification": "Euclidean remainder i % (n : ℤ) with 3 ≤ n satisfies 0 ≤ i % n < n, representing site indices in ℤ/nℤ losslessly."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.deterministic_transient",
+      "kind": "nat_truncating_sub",
+      "justification": "Int.toNat is applied solely to i % (n : ℤ) with n ≥ 3 > 0, which is always nonnegative, so conversion is lossless."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.diskInvariant",
+      "kind": "division_operator",
+      "justification": "Denominator 1 + intensity n p is real and ≥ 1 > 0 since intensity n p ≥ 0."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.disk_bound",
+      "kind": "division_operator",
+      "justification": "Denominator 1 + intensity n p is real and ≥ 1 > 0 since intensity n p ≥ 0."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_atoms",
+      "kind": "junk_value_api",
+      "justification": "The integrand x * exp(-m * x) * besselRatio l x is continuous on [0, 1] by bessel_extension, hence genuinely interval-integrable with no default-0 fallback."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.finite_atoms",
+      "kind": "nat_truncating_sub",
+      "justification": "Static scanner match on real subtraction in 2 * exp(-l) - exp(-2 * l); no natural-number subtraction occurs."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.firstReturn",
+      "kind": "junk_value_api",
+      "justification": "deterministic_transient proves IsLeast {r | 0 < r ∧ h (i + r) = h i} (firstReturn h i) and firstReturn h i ≤ n at every down-step h (i + 1) = h i - 1."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.height",
+      "kind": "modulo_operator",
+      "justification": "Euclidean remainder j % (n : ℤ) under [NeZero n] satisfies 0 ≤ j % n < n, encoding cyclic indexing on Fin n."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.height",
+      "kind": "nat_truncating_sub",
+      "justification": "Int.toNat is applied only to j % (n : ℤ) under [NeZero n], which is nonnegative and therefore lossless."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution",
+      "kind": "division_operator",
+      "justification": "Divisors are 2, Real.pi > 0, and x ∈ [1/2, 1], all strictly positive."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.infinite_distribution",
+      "kind": "junk_value_api",
+      "justification": "For x ∈ [1/2, 1], (1 - x) / x ≥ 0 so Real.sqrt is evaluated strictly on its nonnegative domain."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf",
+      "kind": "division_operator",
+      "justification": "Only evaluated for z ≠ 0 in Disk (as enforced by diskLaw and three_color_cyclic_ca_closed_disk_classification), where 0 < ‖z‖ ≤ 1."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lambdaOf",
+      "kind": "junk_value_api",
+      "justification": "For z ∈ Disk with z ≠ 0, 0 < ‖z‖ ≤ 1 implies (1 - ‖z‖) / ‖z‖ ≥ 0, so Real.toNNReal is lossless."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece",
+      "kind": "junk_value_api",
+      "justification": "iSup operates in the complete lattice TimePoint = Set.Icc (0 : ℝ) 1, matching the supremum over j ∈ ℕ."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.largestPiece",
+      "kind": "nat_truncating_sub",
+      "justification": "Static scanner match on real subtraction 1 - v i; no natural-number subtraction occurs."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.lawLInfty",
+      "kind": "division_operator",
+      "justification": "Divisor is the nonzero constant 2 in ℝ."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.left_density",
+      "kind": "division_operator",
+      "justification": "Limit is taken along 𝓝[>] 0, restricting ε to strictly positive real values."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.left_density",
+      "kind": "nat_truncating_sub",
+      "justification": "Static scanner match on real subtraction 1 - ε; no natural-number subtraction occurs."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.longestReturn",
+      "kind": "junk_value_api",
+      "justification": "deterministic_transient proves IsGreatest (insert 0 {r | ∃ i, h (i + 1) = h i - 1 ∧ firstReturn h i = r}) (longestReturn h), certifying both attainment and the empty-set convention max ∅ = 0."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.longestReturn",
+      "kind": "nat_truncating_sub",
+      "justification": "Static scanner match on integer subtraction h i - 1; no natural-number subtraction occurs."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf",
+      "kind": "division_operator",
+      "justification": "Divisors are 2 * Real.pi > 0 and 1 - θ > 0 (since θ = Int.fract (...) ∈ [0, 1))."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf",
+      "kind": "junk_value_api",
+      "justification": "Since θ = Int.fract (...) ∈ [0, 1), θ / (1 - θ) ≥ 0, so Real.toNNReal is lossless."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.muOf",
+      "kind": "nat_truncating_sub",
+      "justification": "Static scanner match on real subtraction 1 - θ; no natural-number subtraction occurs."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase",
+      "kind": "division_operator",
+      "justification": "Denominator 1 + spike n p a ≥ 1 > 0 because spike n p a ≥ 0 for all n, p, a."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.phase.eq_1",
+      "kind": "division_operator",
+      "justification": "Equation lemma for phase; denominator 1 + spike n p a ≥ 1 > 0 for all n, p, a."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights",
+      "kind": "division_operator",
+      "justification": "Every active division branch enforces n ≥ 3, a > 0, b > 0, q > 0 as applicable; Weights.weights_valid and complete_realization verify valid simplex triples for all z and n."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights",
+      "kind": "junk_value_api",
+      "justification": "Real.sqrt (a / n) is evaluated only in the branch where a = lambdaOf z > 0 and n ≥ 3, so a / n > 0."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.realizingWeights",
+      "kind": "nat_truncating_sub",
+      "justification": "Static scanner match on real subtractions 1 - b/n, 1 - 2*v, and q - c/n; no natural-number subtraction occurs."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.scaled",
+      "kind": "division_operator",
+      "justification": "Guarded by [NeZero n], so (n : ℝ) ≥ 1 > 0; deterministic_transient also certifies exactness of Set.projIcc for n ≥ 3."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.spike",
+      "kind": "division_operator",
+      "justification": "Divisor is the nonzero constant 2 in ℝ."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.step",
+      "kind": "nat_truncating_sub",
+      "justification": "Static scanner match on i - 1 at type Fin n; with Mathlib.Algebra.Ring.Fin and [NeZero n], subtraction is modular wraparound rather than truncating natural subtraction."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.step",
+      "kind": "truncating_sub",
+      "justification": "HSub.hSub at Fin n under Mathlib.Algebra.Ring.Fin and [NeZero n] computes modular predecessor (i + (n - 1)) % n on ℤ/nℤ, matching the ring neighborhood exactly."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.stepSpikeMax",
+      "kind": "junk_value_api",
+      "justification": "iSup and iInf operate in the complete lattice TimePoint = [0, 1], where empty iSup = 0 and empty iInf = 1 match the step-and-spike specification exactly."
+    },
+    {
+      "declaration": "ClosedDiskPhaseDiagramRandomThreeColorCyclic.tau",
+      "kind": "junk_value_api",
+      "justification": "deterministic_transient proves IsLeast {t | ∃ s > 0, step^[t + s] x = step^[t] x} (tau x) for every n ≥ 3 and x, certifying attainment and ruling out sInf junk 0."
+    }
+  ],
+  "shipped_source_files": 184
+}

@@ -1,0 +1,261 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "bdee44a70f55a653350e4d19c4f9a307d88dd7efddcaf35e5ad084e9cce27c39",
+      "source_lines": 90,
+      "reader_sha256": "04598ea1b0c918012cb9a3fa7b6edd5975e280913e5fc49aa712c9556751b991",
+      "reader_lines": 205,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "534ac9c620e2e65796d4bd7acdc7e8b610e6dd7f7df31e021e450ae0e2a0559f",
+      "source_lines": 11,
+      "reader_sha256": "e525718d884435a2c2f81e3e1c7c231b716e30f94aa334bc72492134fa101700",
+      "reader_lines": 12,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/Blocks.lean",
+      "source_sha256": "fda70a79f699df4c96c493c83fabcf28910f6df095e2a935c7d1cfa0b9bee3b8",
+      "source_lines": 107,
+      "reader_sha256": "fda70a79f699df4c96c493c83fabcf28910f6df095e2a935c7d1cfa0b9bee3b8",
+      "reader_lines": 107,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "f2072fc0811bf1f8389bef45631488c6a68016b875d3876218da2d32dd5b426a",
+      "dossier_code_sha256": "9adb2c61697ee28f03ea9a18bcbb2ecdc35818abc2adebabf6f3cca8cd8554db",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/CentralLaw.lean",
+      "source_sha256": "61e9000c8adfd392158f3800b390929b658158dbcf79434e1b66756de8b3ba62",
+      "source_lines": 36,
+      "reader_sha256": "61e9000c8adfd392158f3800b390929b658158dbcf79434e1b66756de8b3ba62",
+      "reader_lines": 36,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b9729a3bc132931a7520b95d893ebdebece34de64aeb23b5c6f47352bd9ecc3d",
+      "dossier_code_sha256": "e982cf6c97829dda36484429e5e5fd4431effe232b3814208c3d5e9b392d8937",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/Conditioning.lean",
+      "source_sha256": "58cdf1d91049064134336b4ad58684435ebfdd060962691582f3b4c093cd0238",
+      "source_lines": 120,
+      "reader_sha256": "58cdf1d91049064134336b4ad58684435ebfdd060962691582f3b4c093cd0238",
+      "reader_lines": 120,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "acf46eb2ccbae853820afceb133c483b3f7cff83dcc418c5b5ef4f72542182b9",
+      "dossier_code_sha256": "47df53efe66cc287cdafaa8d2ba323263e79d209a59957b55527dd0efd52929e",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/Quiet.lean",
+      "source_sha256": "dd1d8ceba5427888db65ba7aa3b478554f2d31948a54f4fe1d0a749b7c7b5c53",
+      "source_lines": 100,
+      "reader_sha256": "dd1d8ceba5427888db65ba7aa3b478554f2d31948a54f4fe1d0a749b7c7b5c53",
+      "reader_lines": 100,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "1a59060325e835a5c745141d3ef81fef5b5f23507e5df2085d568737e1bbc8d8",
+      "dossier_code_sha256": "14e46c23eb24f28377b62f50c6eb60ce221fa432105364a92809b24f176a9d97",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/RareWeights.lean",
+      "source_sha256": "ab019dd39fce0e46b03da01c2945aa2b409f173799983dea0d4f4cc86d44376e",
+      "source_lines": 63,
+      "reader_sha256": "ab019dd39fce0e46b03da01c2945aa2b409f173799983dea0d4f4cc86d44376e",
+      "reader_lines": 63,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "4ff9aec367d5d5e390377603e018356c815d641389025ea860bc122fed3ff91c",
+      "dossier_code_sha256": "d8f737dbac29d9607c8f71648ce8c2969bf986ebb0bd75239dc2ff1f96755599",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/Transfer.lean",
+      "source_sha256": "648982f5ac7ba811742b6fe5f6d7ffb3bca15c72e601fb87529f3515a414f204",
+      "source_lines": 90,
+      "reader_sha256": "648982f5ac7ba811742b6fe5f6d7ffb3bca15c72e601fb87529f3515a414f204",
+      "reader_lines": 90,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "f3963b1f4976979015b66a84275b39ac451f9811093bbd400e34cc1e2a1ebcc3",
+      "dossier_code_sha256": "2d79c70676cdd9b0b9ddc2032291d9fd88236abb9e1094e2bafe7972302dff7a",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/Variation.lean",
+      "source_sha256": "2713e94737e006be10341db735f43f010cd13057f1493257f7a48079d62d2984",
+      "source_lines": 128,
+      "reader_sha256": "2713e94737e006be10341db735f43f010cd13057f1493257f7a48079d62d2984",
+      "reader_lines": 128,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "e449e431694c73bd70f482c3890f5bd971b37944281911de0112d6ced278086a",
+      "dossier_code_sha256": "6b2b267a27f8d646cec061a62a6e89c3cf001fa3b42bb0f892c561d23e4543ea",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/fidelity-packet-record.json",
+      "source_sha256": "f39775aad74f8a8c82101dc636dabd31c6190e555444d26d2a71cefa72c9a146",
+      "source_lines": 386,
+      "reader_sha256": "7262137a612c9b13239bc5ce76726b091c3457df12bccb366c03f2b03bbe1b72",
+      "reader_lines": 381,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/fidelity.json",
+      "source_sha256": "0f99dd821c24b7395203e9d9dd28982d7207af8ab0de12ba4e7cfeb871139844",
+      "source_lines": 603,
+      "reader_sha256": "30665a4a9c7aa4c193dbce8ee5d38232e4c3a0d22dc1b728df66abf7df2dbb71",
+      "reader_lines": 586,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "ClosedDiskPhaseDiagramRandomThreeColorCyclic/receipt.json",
+      "source_sha256": "776d4057bbb64b4418fcd1f1ab64080eec39e91b871e43a005b8a7f9b88785be",
+      "source_lines": 9099,
+      "reader_sha256": "4e17498a9cf3e6a77baf809c8c7822b5a348aefcbc7bdc54d389d21d3b574625",
+      "reader_lines": 8300,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "a3cb0af7b5e548c25df147e9568b28099ab95872b7fff5428900c0260231a55d",
+      "source_lines": 70,
+      "reader_sha256": "d157e05f60160b5bb01ec4c064ae4993df582ebeed7d01f04e548663a506f078",
+      "reader_lines": 72,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "d5468a7d13292cc4595d18123451ffe9aaacae7ba7dfc2d68155afba38f5b1fe",
+      "source_lines": 489,
+      "reader_sha256": "7a1d15e357cf2bd2d7b54e773cc42fa164571bcd1a249a1b727a31ab078f656e",
+      "reader_lines": 485,
+      "summary": "standalone reader metadata export; claim counts taken from the audit receipt"
+    }
+  ]
+}
