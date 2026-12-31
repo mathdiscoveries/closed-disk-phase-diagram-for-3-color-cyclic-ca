@@ -1,0 +1,122 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "theorem1_exhaustive",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "dyckpairs": {
+      "auxiliary": false,
+      "key": "dyckpairs",
+      "note": "Number of exact (k,j) Dyck return identities verified for k=1..7",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "exhaustivewords": {
+      "auxiliary": false,
+      "key": "exhaustivewords",
+      "note": "Total 3^(n-1) words with x_0=0 checked for n=3..10",
+      "ratio": null,
+      "raw": "29520",
+      "tex": "29{,}520",
+      "word": "twenty-nine thousand five hundred twenty"
+    },
+    "f111": {
+      "auxiliary": false,
+      "key": "f111",
+      "note": "Left-limit density f_{1,1}(1-)",
+      "ratio": null,
+      "raw": "0.4950",
+      "tex": "0.4950",
+      "word": null
+    },
+    "n10count": {
+      "auxiliary": false,
+      "key": "n10count",
+      "note": "Number of x_0=0 configurations at n=10",
+      "ratio": null,
+      "raw": "19683",
+      "tex": "19{,}683",
+      "word": "nineteen thousand six hundred eighty-three"
+    },
+    "n10tau0": {
+      "auxiliary": false,
+      "key": "n10tau0",
+      "note": "Count of n=10 (x_0=0) configurations with tau=0",
+      "ratio": null,
+      "raw": "681",
+      "tex": "681",
+      "word": "six hundred eighty-one"
+    },
+    "n10tau5": {
+      "auxiliary": false,
+      "key": "n10tau5",
+      "note": "Count of n=10 (x_0=0) configurations with tau=5",
+      "ratio": null,
+      "raw": "3230",
+      "tex": "3230",
+      "word": "three thousand two hundred thirty"
+    },
+    "p010": {
+      "auxiliary": false,
+      "key": "p010",
+      "note": "Atom mass P(L_{1,0}=0) = 2e^{-1} - e^{-2}",
+      "ratio": null,
+      "raw": "0.6004",
+      "tex": "0.6004",
+      "word": null
+    },
+    "p011": {
+      "auxiliary": false,
+      "key": "p011",
+      "note": "Atom mass P(L_{1,1}=0) = e^{-1}(2e^{-1} - e^{-2})",
+      "ratio": null,
+      "raw": "0.2209",
+      "tex": "0.2209",
+      "word": null
+    },
+    "p111": {
+      "auxiliary": false,
+      "key": "p111",
+      "note": "Atom mass P(L_{1,1}=1) from the Bessel integral",
+      "ratio": null,
+      "raw": "0.0932",
+      "tex": "0.0932",
+      "word": null
+    },
+    "witnessgap": {
+      "auxiliary": false,
+      "key": "witnessgap",
+      "note": "Maximal weak-record gap G(h) of the n=11 example",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "witnessreturn": {
+      "auxiliary": false,
+      "key": "witnessreturn",
+      "note": "Longest down-step return D(h) of the n=11 example",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "witnesstau": {
+      "auxiliary": false,
+      "key": "witnesstau",
+      "note": "Exact transient of the n=11 example configuration",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    }
+  }
+}
