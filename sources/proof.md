@@ -339,7 +339,7 @@ $$
 
 **Proposition 4.3.** *Let $P_j = V_j \prod_{i=1}^{j-1}(1 - V_i)$ for independent $V_j \sim \operatorname{Beta}(1/2, j/2)$ ($j \ge 1$). Then:*
 1. *For every fixed $m \ge 1$, conditionally on $W(\eta) \ge 0$, $(G_1^*/n, \dots, G_m^*/n) \Longrightarrow (P_1, \dots, P_m)$.*
-2. *$L_\infty = \sup_{j \ge 1} P_j$ has a continuous distribution on $(0, 1)$ (so $\mathbb{P}(L_\infty = x) = 0$ for all $x \in \mathbb{R}$), satisfies $\Phi(\mathcal{T}(B)) \stackrel{d}{=} L_\infty$, and obeys $\mathbb{P}(L_\infty > x) = \frac{2}{\pi}\sqrt{\frac{1 - x}{x}}$ for all $x \in [1/2, 1]$.*
+2. *$L_\infty = \sup_{j \ge 1} P_j$ has a continuous distribution giving probability one to $(0, 1)$ (so $\mathbb{P}(L_\infty = x) = 0$ for all $x \in \mathbb{R}$), satisfies $\Phi(\mathcal{T}(B)) \stackrel{d}{=} L_\infty$, and obeys $\mathbb{P}(L_\infty > x) = \frac{2}{\pi}\sqrt{\frac{1 - x}{x}}$ for all $x \in [1/2, 1]$.*
 
 *Proof.* (1) On $\Delta_m = \{x \in (0, 1)^m : s_m := x_1 + \dots + x_m < 1\}$, put $r_j(x) = 1 - s_j$ ($r_0(x) = 1$). The inverse transformation $v_j = x_j / r_{j-1}(x)$ has $1 - v_j = r_j(x)/r_{j-1}(x)$ and Jacobian $\prod_{j=1}^{m-1} r_j(x)^{-1}$. Multiplying the independent $\operatorname{Beta}(1/2, j/2)$ densities and applying Legendre's duplication formula $\Gamma(m/2)\Gamma((m+1)/2) = 2^{1-m}\sqrt{\pi}(m - 1)!$ gives the joint density of $(P_1, \dots, P_m)$ on $\Delta_m$:
 $$
